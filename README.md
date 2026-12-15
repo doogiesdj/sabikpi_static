@@ -3,7 +3,7 @@
 부여군(충청남도)의 6개 정책 분야 30개 핵심 성과지표(KPI)를 보여주는 정적 웹 대시보드입니다.
 빌드 도구 없이 `index.html`을 브라우저로 열면 동작합니다.
 
-바로 보기: https://doogiesdj.github.io/sabipki/
+바로 보기: https://doogiesdj.github.io/sabikpi_static/
 
 - 분야: 인구·정주, 관광·역사문화, 농업·농촌, 경제·일자리·재정, 복지·보건, 환경·안전
 - 차트: ECharts 5.5.1 (`vendor/echarts.min.js`)
@@ -18,7 +18,7 @@
 | `data/poi_kpi.csv` | 관광지별 KPI (예시 값) |
 | `data/eupmyeon.csv`, `tourism_monthly.csv`, `goodtrae_crops.csv` | 보조 차트용 예시 값 |
 
-현재 30개 중 11개 지표가 실제 값이며, 나머지 지표와 모든 목표치는 예시 값입니다.
+현재 30개 중 19개 지표가 실제 값이며, 나머지 지표와 모든 목표치는 예시 값입니다.
 
 ## 다시 만들기
 

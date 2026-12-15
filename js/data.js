@@ -24,14 +24,16 @@ window.BK_DATA = {
    "name": "귀농·귀촌 인구",
    "unit": "명/년",
    "direction": "up",
-   "actual_2025": 1780,
-   "target_2025": 1700,
-   "target_2030": 2200,
-   "source": "통계청 귀농어·귀촌인통계",
+   "actual_2025": 1410,
+   "target_2025": 1347,
+   "target_2030": 1743,
+   "source": "부여군 발표(대전일보 보도)",
    "definition": "해당 연도 부여군으로 전입한 귀농·귀촌인",
    "rationale": "대도시권(세종·대전) 접근성을 살린 유입 전략의 성과",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2023,
+   "source_url": "https://www.daejonilbo.com/news/articleView.html?idxno=2199206",
+   "real_note": "귀농인 103명 + 귀촌인 1307명. 2024~2025년 값은 KOSIS 귀농어·귀촌인통계에서 확인 필요"
   },
   {
    "kpi_id": "P3",
@@ -56,14 +58,16 @@ window.BK_DATA = {
    "name": "청년(19~39세) 인구 비중",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 15.8,
-   "target_2025": 16.5,
-   "target_2030": 17,
-   "source": "행정안전부 주민등록인구통계",
+   "actual_2025": 12.1,
+   "target_2025": 12.6,
+   "target_2030": 13,
+   "source": "DataKorea(행정안전부 주민등록인구현황 5세별 인용)",
    "definition": "전체 인구 중 19~39세 인구 비율",
    "rationale": "청년 유출이 고령화를 가속 — 청년 정착 정책 점검",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2025,
+   "source_url": "https://www.datakorea.io/profile/region/44760",
+   "real_note": "5세 단위 자료라 19~39세 대신 20~39세로 계산(7083명 ÷ 58377명). 2016년은 17.3%"
   },
   {
    "kpi_id": "P5",
@@ -71,14 +75,16 @@ window.BK_DATA = {
    "name": "월평균 생활인구",
    "unit": "만명",
    "direction": "up",
-   "actual_2025": 24.6,
-   "target_2025": 23,
-   "target_2030": 30,
-   "source": "행정안전부·통계청 생활인구 산정",
+   "actual_2025": 30,
+   "target_2025": 28,
+   "target_2030": 36.6,
+   "source": "국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계)",
    "definition": "등록인구 + 월 1회 3시간 이상 머문 체류인구",
    "rationale": "관광객 많은 부여의 실질 인구 규모를 보여주는 지표",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2026,
+   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=480202",
+   "real_note": "2025년 7월~2026년 6월 월평균 생활인구 30만366명(등록 6만375명 + 체류 23만9991명)"
   },
   {
    "kpi_id": "T1",
@@ -86,14 +92,16 @@ window.BK_DATA = {
    "name": "연간 관광객 수",
    "unit": "만명",
    "direction": "up",
-   "actual_2025": 548,
-   "target_2025": 520,
-   "target_2030": 700,
-   "source": "한국관광공사 한국관광데이터랩",
+   "actual_2025": 365.3,
+   "target_2025": 347,
+   "target_2030": 467,
+   "source": "한국관광데이터랩 2025 주요관광지점 입장객통계(투데이충남 2026-11-05 보도)",
    "definition": "주요 관광지점 입장객 및 이동통신 기반 방문객",
    "rationale": "백제역사유적지구(유네스코 세계유산) 보유 — 핵심 성장 동력",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2025,
+   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=479600",
+   "real_note": "부여군 주요관광지점 입장객 합계 365만3079명. 이동통신 기반 방문객 수가 아니라 관광지점 입장객 기준"
   },
   {
    "kpi_id": "T2",
@@ -116,14 +124,16 @@ window.BK_DATA = {
    "name": "관광객 1인당 지출액",
    "unit": "원",
    "direction": "up",
-   "actual_2025": 38500,
-   "target_2025": 40000,
-   "target_2030": 50000,
-   "source": "한국관광데이터랩 카드소비 분석",
+   "actual_2025": 142600,
+   "target_2025": 148156,
+   "target_2030": 185195,
+   "source": "국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계)",
    "definition": "관광객 카드 소비액 ÷ 관광객 수",
    "rationale": "방문객 수보다 지역에 남는 돈이 중요",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2026,
+   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=480202",
+   "real_note": "대체 지표: 카드를 쓴 체류인구 1인당 월평균 카드사용액 14.26만 원(2025.7~2026.6). 관광객 1인당 지출액과 정의가 다름"
   },
   {
    "kpi_id": "T4",
@@ -276,14 +286,16 @@ window.BK_DATA = {
    "name": "사업체 종사자 수",
    "unit": "명",
    "direction": "up",
-   "actual_2025": 22350,
-   "target_2025": 22500,
-   "target_2030": 24000,
-   "source": "통계청 전국사업체조사",
+   "actual_2025": 15396,
+   "target_2025": 15499,
+   "target_2030": 16533,
+   "source": "DataKorea(고용노동부 사업체노동실태현황 인용)",
    "definition": "부여군 소재 사업체 종사자 합계",
    "rationale": "고용 기반의 규모 변화",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2024,
+   "source_url": "https://www.datakorea.io/profile/region/44760",
+   "real_note": "전국사업체조사 기반 사업체노동실태현황 종사자수. 전국 군 평균 17126명"
   },
   {
    "kpi_id": "E4",
@@ -291,14 +303,16 @@ window.BK_DATA = {
    "name": "산업단지 분양률",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 78,
-   "target_2025": 85,
-   "target_2030": 100,
-   "source": "한국산업단지공단 산업입지정보",
+   "actual_2025": 100,
+   "target_2025": 109,
+   "target_2030": 128,
+   "source": "부여군청 산업(농공)단지현황",
    "definition": "조성된 산업단지 면적 중 분양 완료 비율",
    "rationale": "기업 유치와 일자리 창출의 선행 지표",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2024,
+   "source_url": "https://www.buyeo.go.kr/kor/sub04_03_04.do",
+   "real_note": "2024.1.1 기준 농공단지 6곳 분양면적이 산업시설 면적과 같음(분양 완료). 조성 중인 부여일반산업단지(2028 준공 목표)는 제외"
   },
   {
    "kpi_id": "E5",
@@ -355,14 +369,16 @@ window.BK_DATA = {
    "name": "일반건강검진 수검률",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 76.8,
-   "target_2025": 78,
-   "target_2030": 80,
-   "source": "국민건강보험공단 건강검진통계",
+   "actual_2025": 68.6,
+   "target_2025": 69.7,
+   "target_2030": 71.5,
+   "source": "국민건강보험공단 1차 일반·생애건강검진 수검률(공공데이터포털)",
    "definition": "검진 대상자 중 실제 수검자 비율",
    "rationale": "의료 접근성 낮은 농촌의 예방적 건강관리",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2025,
+   "source_url": "https://www.data.go.kr/data/15064618/fileData.do",
+   "real_note": "대상 27574명 중 수검 18906명(68.56%). 파일의 지표연도 기준. 전국 평균(2024) 75.6%"
   },
   {
    "kpi_id": "W4",
@@ -476,106 +492,6 @@ window.BK_DATA = {
  ],
  "trend": [
   {
-   "kpi_id": "P2",
-   "year": 2021,
-   "value": 1420
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2022,
-   "value": 1509
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2023,
-   "value": 1598
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2024,
-   "value": 1695
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2025,
-   "value": 1780
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2021,
-   "value": 17.2
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2022,
-   "value": 16.9
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2023,
-   "value": 16.5
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2024,
-   "value": 16.2
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2025,
-   "value": 15.8
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2021,
-   "value": 18.5
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2022,
-   "value": 19.8
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2023,
-   "value": 21.7
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2024,
-   "value": 22.9
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2025,
-   "value": 24.6
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2021,
-   "value": 310
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2022,
-   "value": 399
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2023,
-   "value": 487
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2024,
-   "value": 522
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2025,
-   "value": 548
-  },
-  {
    "kpi_id": "T2",
    "year": 2021,
    "value": 6.8
@@ -599,31 +515,6 @@ window.BK_DATA = {
    "kpi_id": "T2",
    "year": 2025,
    "value": 9.4
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2021,
-   "value": 31000
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2022,
-   "value": 32770
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2023,
-   "value": 34910
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2024,
-   "value": 36425
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2025,
-   "value": 38500
   },
   {
    "kpi_id": "T5",
@@ -726,56 +617,6 @@ window.BK_DATA = {
    "value": 1540
   },
   {
-   "kpi_id": "E3",
-   "year": 2021,
-   "value": 21400
-  },
-  {
-   "kpi_id": "E3",
-   "year": 2022,
-   "value": 21621
-  },
-  {
-   "kpi_id": "E3",
-   "year": 2023,
-   "value": 21883
-  },
-  {
-   "kpi_id": "E3",
-   "year": 2024,
-   "value": 22113
-  },
-  {
-   "kpi_id": "E3",
-   "year": 2025,
-   "value": 22350
-  },
-  {
-   "kpi_id": "E4",
-   "year": 2021,
-   "value": 61
-  },
-  {
-   "kpi_id": "E4",
-   "year": 2022,
-   "value": 65
-  },
-  {
-   "kpi_id": "E4",
-   "year": 2023,
-   "value": 70
-  },
-  {
-   "kpi_id": "E4",
-   "year": 2024,
-   "value": 74
-  },
-  {
-   "kpi_id": "E4",
-   "year": 2025,
-   "value": 78
-  },
-  {
    "kpi_id": "W2",
    "year": 2021,
    "value": 820
@@ -799,31 +640,6 @@ window.BK_DATA = {
    "kpi_id": "W2",
    "year": 2025,
    "value": 1560
-  },
-  {
-   "kpi_id": "W3",
-   "year": 2021,
-   "value": 71.5
-  },
-  {
-   "kpi_id": "W3",
-   "year": 2022,
-   "value": 72.8
-  },
-  {
-   "kpi_id": "W3",
-   "year": 2023,
-   "value": 74.3
-  },
-  {
-   "kpi_id": "W3",
-   "year": 2024,
-   "value": 75.3
-  },
-  {
-   "kpi_id": "W3",
-   "year": 2025,
-   "value": 76.8
   },
   {
    "kpi_id": "W4",
@@ -1224,6 +1040,206 @@ window.BK_DATA = {
    "kpi_id": "V5",
    "year": 2025,
    "value": 3.17
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2023,
+   "value": 1410
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2025,
+   "value": 12.1
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2025,
+   "value": 365.3
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "E3",
+   "year": 2021,
+   "value": 11045
+  },
+  {
+   "kpi_id": "E3",
+   "year": 2022,
+   "value": 12455
+  },
+  {
+   "kpi_id": "E3",
+   "year": 2023,
+   "value": 14159
+  },
+  {
+   "kpi_id": "E3",
+   "year": 2024,
+   "value": 15396
+  },
+  {
+   "kpi_id": "E3",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "E4",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "E4",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "E4",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "E4",
+   "year": 2024,
+   "value": 100
+  },
+  {
+   "kpi_id": "E4",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "W3",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "W3",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "W3",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "W3",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "W3",
+   "year": 2025,
+   "value": 68.6
   }
  ],
  "eupmyeon": [
@@ -1911,6 +1927,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 11
+  "realCount": 19
  }
 };
