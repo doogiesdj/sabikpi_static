@@ -27,7 +27,8 @@ a { color: inherit; }
   background-image: radial-gradient(circle at 50% 50%, transparent 0 15px, var(--gold) 15px 16px, transparent 16.5px), radial-gradient(circle at 0 0, transparent 0 15px, var(--gold) 15px 16px, transparent 16.5px);
   background-size: 44px 44px; }
 .brand { display: flex; align-items: center; gap: 12px; padding: 26px 22px 22px; text-decoration: none; }
-.brand-mark { width: 46px; height: 46px; flex: none; }
+.brand-mark { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--cream); border-radius: 12px; box-shadow: 0 0 0 1.5px var(--gold); }
+.brand-mark img { width: 40px; height: auto; display: block; }
 .brand-text { display: flex; flex-direction: column; gap: 2px; }
 .brand-text strong { font-family: var(--f-display); font-weight: 400; font-size: 26px; line-height: 1; color: var(--cream); letter-spacing: -.01em; }
 .brand-text span { font-size: 12px; color: rgba(251, 239, 213, .65); }
