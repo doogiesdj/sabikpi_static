@@ -1,6 +1,5 @@
 kpi_id,year,value,source_name,source_url,note
-P1,2025,58377,충청남도 인구현황(행정안전부 주민등록 기준),https://www.chungnam.go.kr/cnportal/cnStats/cnstats/list.do?menuNo=500908,2025년 말 주민등록 내국인 인구. 2021~2024년 연말 값은 확인하지 못함
-P3,2025,0.61,DataKorea(통계청 인구동향조사 인용),https://www.datakorea.io/profile/region/44760,2025년 값만 확인. KOSIS 시군구 합계출산율로 교차 확인 필요
+P3,2025,0.61,DataKorea(통계청 인구동향조사 인용),https://www.datakorea.io/profile/region/44760,2025년 값은 DataKorea·2021~2024년은 충청남도 출산·보육현황. KOSIS 시군구 합계출산율로 교차 확인 필요
 T4,2024,106,부여군 발표(뉴시스 2024-10-07 보도),https://mobile.newsis.com/view/NISX20241007_0002911124,제70회 백제문화제 전체 행사장 관람객 잠정 집계
 A1,2025,5045,통계청 2025년 농가경제조사(충청남도 인용),https://www.chungnam.go.kr/governor/bbs/B0000092/view.do?nttId=2187669&menuNo=600009,부여군 단위 통계가 없어 충청남도 평균값
 A2,2023,3092,부여군 굿뜨래 품질경영 평가 결과(아주경제 2024-01-04 보도),https://www.ajunews.com/view/20240104102208947,굿뜨래 농산물·가공식품 매출. 여러 언론 일치
@@ -13,9 +12,6 @@ W1,2024,4953,충남노인일자리통합지원센터 게재 기사(투데이충�
 V4,2025,9,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 200건·부상 286명. 전국 합계가 2025년 값과 일치해 2025년으로 판단
 V5,2024,2.83,행정안전부 지역안전지수(KOSIS 지역안전등급현황),https://www.ndmi.go.kr/home/board/download.do?menukey=6011&fno=8960&bid=10&did=2239255,6개 분야 등급 평균(2·2·3·3·3·4). 열 제목 없는 발췌로 확인
 V5,2025,3.17,행정안전부 지역안전지수(국립재난안전연구원 게시),https://www.ndmi.go.kr/home/board/download.do?menukey=6011&fno=8960&bid=10&did=2239255,교통사고2·화재4·범죄3·생활안전3·자살3·감염병4의 평균
-P2,2023,1410,부여군 발표(대전일보 보도),https://www.daejonilbo.com/news/articleView.html?idxno=2199206,귀농인 103명 + 귀촌인 1307명. 2024~2025년 값은 KOSIS 귀농어·귀촌인통계에서 확인 필요
-P4,2025,12.1,DataKorea(행정안전부 주민등록인구현황 5세별 인용),https://www.datakorea.io/profile/region/44760,5세 단위 자료라 19~39세 대신 20~39세로 계산(7083명 ÷ 58377명). 2016년은 17.3%
-P5,2026,30.0,국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계),https://www.todaychungnam.net/news/articleView.html?idxno=480202,2025년 7월~2026년 6월 월평균 생활인구 30만366명(등록 6만375명 + 체류 23만9991명)
 T1,2025,365.3,한국관광데이터랩 2025 주요관광지점 입장객통계(투데이충남 2026-11-05 보도),https://www.todaychungnam.net/news/articleView.html?idxno=479600,부여군 주요관광지점 입장객 합계 365만3079명. 이동통신 기반 방문객 수가 아니라 관광지점 입장객 기준
 T3,2026,142600,국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계),https://www.todaychungnam.net/news/articleView.html?idxno=480202,대체 지표: 카드를 쓴 체류인구 1인당 월평균 카드사용액 14.26만 원(2025.7~2026.6). 관광객 1인당 지출액과 정의가 다름
 E3,2021,11045,DataKorea(고용노동부 사업체노동실태현황 인용),https://www.datakorea.io/profile/region/44760,전국사업체조사 기반 사업체노동실태현황 종사자수. 전국사업체조사 종사자 합계와 범위가 다를 수 있음
@@ -24,3 +20,24 @@ E3,2023,14159,DataKorea(고용노동부 사업체노동실태현황 인용),http
 E3,2024,15396,DataKorea(고용노동부 사업체노동실태현황 인용),https://www.datakorea.io/profile/region/44760,전국사업체조사 기반 사업체노동실태현황 종사자수. 전국 군 평균 17126명
 E4,2024,100,부여군청 산업(농공)단지현황,https://www.buyeo.go.kr/kor/sub04_03_04.do,2024.1.1 기준 농공단지 6곳 분양면적이 산업시설 면적과 같음(분양 완료). 조성 중인 부여일반산업단지(2028 준공 목표)는 제외
 W3,2025,68.6,국민건강보험공단 1차 일반·생애건강검진 수검률(공공데이터포털),https://www.data.go.kr/data/15064618/fileData.do,대상 27574명 중 수검 18906명(68.56%). 파일의 지표연도 기준. 전국 평균(2024) 75.6%
+P3,2021,0.68,충청남도 출산·보육현황(통계청 인구동향조사),https://www.chungnam.go.kr/welfare/stats/welfareStatistics/fertrate.do?menuNo=2100007,시군구 합계출산율
+P3,2022,0.75,충청남도 출산·보육현황(통계청 인구동향조사),https://www.chungnam.go.kr/welfare/stats/welfareStatistics/fertrate.do?menuNo=2100007,시군구 합계출산율
+P3,2023,0.54,충청남도 출산·보육현황(통계청 인구동향조사),https://www.chungnam.go.kr/welfare/stats/welfareStatistics/fertrate.do?menuNo=2100007,시군구 합계출산율
+P3,2024,0.67,충청남도 출산·보육현황(통계청 인구동향조사),https://www.chungnam.go.kr/welfare/stats/welfareStatistics/fertrate.do?menuNo=2100007,시군구 합계출산율
+P1,2021,63774,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,2021년 12월 말 주민등록 인구
+P1,2022,62343,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,2022년 12월 말 주민등록 인구
+P1,2023,61046,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,2023년 12월 말 주민등록 인구
+P1,2024,59550,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,2024년 12월 말 주민등록 인구
+P1,2025,58377,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,2025년 12월 말 주민등록 인구
+P4,2021,14.3,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,10세 단위 자료라 19~39세 대신 20~39세로 계산(9150명 ÷ 63774명)
+P4,2022,13.6,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,10세 단위 자료라 19~39세 대신 20~39세로 계산(8492명 ÷ 62343명)
+P4,2023,13.0,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,10세 단위 자료라 19~39세 대신 20~39세로 계산(7961명 ÷ 61046명)
+P4,2024,12.5,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,10세 단위 자료라 19~39세 대신 20~39세로 계산(7437명 ÷ 59550명)
+P4,2025,12.1,행정안전부 주민등록 인구통계(연령별 인구현황 12월 말),https://jumin.mois.go.kr/ageStatMonth.do,10세 단위 자료라 19~39세 대신 20~39세로 계산(7083명 ÷ 58377명)
+P2,2021,1654,충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원),https://www.data.go.kr/data/15032210/fileData.do,귀농인 152명 + 귀촌인 1502명
+P2,2022,1557,충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원),https://www.data.go.kr/data/15032210/fileData.do,귀농인 141명 + 귀촌인 1416명
+P2,2023,1410,충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원),https://www.data.go.kr/data/15032210/fileData.do,귀농인 103명 + 귀촌인 1307명
+P2,2024,1297,충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원),https://www.data.go.kr/data/15032210/fileData.do,귀농인 102명 + 귀촌인 1195명
+P2,2025,1339,충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원),https://www.data.go.kr/data/15032210/fileData.do,귀농인 112명 + 귀촌인 1227명
+P5,2024,29.4,국가데이터처 시군구별 생활인구(행정안전부 공동·실험적통계),https://data.mods.go.kr/nowcast/popul_living_gender.do?initId=30,2024년 1~12월 월평균 293981명(등록 약 6만명 + 체류 + 외국인). 생활인구는 2024년 1월부터 월별 공표
+P5,2025,29.4,국가데이터처 시군구별 생활인구(행정안전부 공동·실험적통계),https://data.mods.go.kr/nowcast/popul_living_gender.do?initId=30,2025년 1~12월 월평균 293511명. 2025년 7월~2026년 6월 평균은 300366명·2026년 상반기 평균은 288478명

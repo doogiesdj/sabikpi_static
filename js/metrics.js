@@ -73,14 +73,17 @@
       const prev = prevPoint ? prevPoint.value : null;
       const improved = prev == null ? null
         : k.direction === 'down' ? k.actual_2025 < prev : k.actual_2025 > prev;
-      const start = first ? first.value : k.actual_2025;
-      const span = k.target_2030 - start;
-      const roadmap = span === 0 ? 100 : round1(((k.actual_2025 - start) / span) * 100);
+      // 진척도는 출발점(첫 실제 값)이 최근 값보다 앞서 있고, 2030 목표가 출발점보다 '개선' 쪽에 있을 때만 잰다.
+      // 값이 하나뿐이면 늘 0%가 되고, 목표가 출발점보다 나쁜 쪽이면 후퇴가 진척처럼 보이기 때문이다.
+      const span = first ? k.target_2030 - first.value : 0;
+      const targetAhead = k.direction === 'down' ? span < 0 : span > 0;
+      const roadmap = known.length > 1 && targetAhead ? round1(((k.actual_2025 - first.value) / span) * 100) : null;
+      const roadmapFrom = roadmap == null ? null : first;
       // 개선 지수는 2021년 값이 있을 때만 그린다(기준 연도가 섞이면 비교가 틀어진다).
       const base = trend.length && trend[0].year === 2021 ? trend[0].value : null;
       return Object.freeze({
         ...k, rate, status: statusOf(rate), trend, base, prev, prevYear: prevPoint ? prevPoint.year : null,
-        dataYear: k.data_year ?? 2025, isReal: Boolean(k.is_real), improved, roadmap,
+        dataYear: k.data_year ?? 2025, isReal: Boolean(k.is_real), improved, roadmap, roadmapFrom,
         index: trend.map((t) => ({ year: t.year, value: improvementIndex(t.value, base, k.direction) })),
       });
     });

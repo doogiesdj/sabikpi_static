@@ -154,7 +154,7 @@
       ${sp.list.map(([id, span, title, sub, h]) => card(id, span, title, sub, h) + (id === 'tzoom' ? board : '')).join('')}
       ${card('rate', restSpan, '지표별 최근 달성률', '점선이 목표 100%. 실제 값은 자료 연도가 지표마다 다름', 300)}
       ${card('index', d.id === 'tour' ? 12 : 6, '2021년 이후 추이', d.id === 'tour' ? '2021년 = 100으로 맞춘 개선 지수. 2021년 실제 값이 없는 지표는 빠짐' : '2021년 = 100으로 맞춘 개선 지수. 2021년 실제 값이 없는 지표는 빠짐', 300)}
-      ${card('road', 12, '2030년 목표까지의 진척', '2021년 값에서 2030년 목표까지 간 거리', 280)}
+      ${card('road', 12, '2030년 목표까지의 진척', '첫 실제 값에서 2030년 목표까지 간 거리. 비교할 과거 값이 없거나 목표가 출발점보다 나쁜 쪽인 지표는 빠짐', 280)}
     </div>`;
     const charts = { ...sp.charts, rate: CH.rateBars(d.kpis), index: CH.indexLines(d.kpis), road: CH.roadmapBars(d.kpis) };
     d.kpis.forEach((k) => { charts[`g-${k.kpi_id}`] = CH.miniGauge(k); if (hasTrend(k)) charts[`s-${k.kpi_id}`] = CH.sparkline(k); });

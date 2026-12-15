@@ -10,13 +10,13 @@ window.BK_DATA = {
    "actual_2025": 58377,
    "target_2025": 58717,
    "target_2030": 58231,
-   "source": "충청남도 인구현황(행정안전부 주민등록 기준)",
+   "source": "행정안전부 주민등록 인구통계(연령별 인구현황 12월 말)",
    "definition": "연말 기준 부여군 주민등록 인구",
    "rationale": "인구감소지역 지정 — 감소 속도 완화가 최우선 과제",
    "is_real": true,
    "data_year": 2025,
-   "source_url": "https://www.chungnam.go.kr/cnportal/cnStats/cnstats/list.do?menuNo=500908",
-   "real_note": "2025년 말 주민등록 내국인 인구. 2021~2024년 연말 값은 확인하지 못함"
+   "source_url": "https://jumin.mois.go.kr/ageStatMonth.do",
+   "real_note": "2025년 12월 말 주민등록 인구"
   },
   {
    "kpi_id": "P2",
@@ -24,16 +24,16 @@ window.BK_DATA = {
    "name": "귀농·귀촌 인구",
    "unit": "명/년",
    "direction": "up",
-   "actual_2025": 1410,
-   "target_2025": 1347,
-   "target_2030": 1743,
-   "source": "부여군 발표(대전일보 보도)",
+   "actual_2025": 1339,
+   "target_2025": 1279,
+   "target_2030": 1655,
+   "source": "충청남도 귀농귀촌 현황(공공데이터포털·충청남도농업기술원)",
    "definition": "해당 연도 부여군으로 전입한 귀농·귀촌인",
    "rationale": "대도시권(세종·대전) 접근성을 살린 유입 전략의 성과",
    "is_real": true,
-   "data_year": 2023,
-   "source_url": "https://www.daejonilbo.com/news/articleView.html?idxno=2199206",
-   "real_note": "귀농인 103명 + 귀촌인 1307명. 2024~2025년 값은 KOSIS 귀농어·귀촌인통계에서 확인 필요"
+   "data_year": 2025,
+   "source_url": "https://www.data.go.kr/data/15032210/fileData.do",
+   "real_note": "귀농인 112명 + 귀촌인 1227명"
   },
   {
    "kpi_id": "P3",
@@ -50,7 +50,7 @@ window.BK_DATA = {
    "is_real": true,
    "data_year": 2025,
    "source_url": "https://www.datakorea.io/profile/region/44760",
-   "real_note": "2025년 값만 확인. KOSIS 시군구 합계출산율로 교차 확인 필요"
+   "real_note": "2025년 값은 DataKorea·2021~2024년은 충청남도 출산·보육현황. KOSIS 시군구 합계출산율로 교차 확인 필요"
   },
   {
    "kpi_id": "P4",
@@ -61,13 +61,13 @@ window.BK_DATA = {
    "actual_2025": 12.1,
    "target_2025": 12.6,
    "target_2030": 13,
-   "source": "DataKorea(행정안전부 주민등록인구현황 5세별 인용)",
+   "source": "행정안전부 주민등록 인구통계(연령별 인구현황 12월 말)",
    "definition": "전체 인구 중 19~39세 인구 비율",
    "rationale": "청년 유출이 고령화를 가속 — 청년 정착 정책 점검",
    "is_real": true,
    "data_year": 2025,
-   "source_url": "https://www.datakorea.io/profile/region/44760",
-   "real_note": "5세 단위 자료라 19~39세 대신 20~39세로 계산(7083명 ÷ 58377명). 2016년은 17.3%"
+   "source_url": "https://jumin.mois.go.kr/ageStatMonth.do",
+   "real_note": "10세 단위 자료라 19~39세 대신 20~39세로 계산(7083명 ÷ 58377명)"
   },
   {
    "kpi_id": "P5",
@@ -75,16 +75,16 @@ window.BK_DATA = {
    "name": "월평균 생활인구",
    "unit": "만명",
    "direction": "up",
-   "actual_2025": 30,
-   "target_2025": 28,
-   "target_2030": 36.6,
-   "source": "국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계)",
+   "actual_2025": 29.4,
+   "target_2025": 27.5,
+   "target_2030": 35.9,
+   "source": "국가데이터처 시군구별 생활인구(행정안전부 공동·실험적통계)",
    "definition": "등록인구 + 월 1회 3시간 이상 머문 체류인구",
    "rationale": "관광객 많은 부여의 실질 인구 규모를 보여주는 지표",
    "is_real": true,
-   "data_year": 2026,
-   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=480202",
-   "real_note": "2025년 7월~2026년 6월 월평균 생활인구 30만366명(등록 6만375명 + 체류 23만9991명)"
+   "data_year": 2025,
+   "source_url": "https://data.mods.go.kr/nowcast/popul_living_gender.do?initId=30",
+   "real_note": "2025년 1~12월 월평균 293511명. 2025년 7월~2026년 6월 평균은 300366명·2026년 상반기 평균은 288478명"
   },
   {
    "kpi_id": "T1",
@@ -767,49 +767,24 @@ window.BK_DATA = {
    "value": 58.4
   },
   {
-   "kpi_id": "P1",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "P1",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "P1",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "P1",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "P1",
-   "year": 2025,
-   "value": 58377
-  },
-  {
    "kpi_id": "P3",
    "year": 2021,
-   "value": null
+   "value": 0.68
   },
   {
    "kpi_id": "P3",
    "year": 2022,
-   "value": null
+   "value": 0.75
   },
   {
    "kpi_id": "P3",
    "year": 2023,
-   "value": null
+   "value": 0.54
   },
   {
    "kpi_id": "P3",
    "year": 2024,
-   "value": null
+   "value": 0.67
   },
   {
    "kpi_id": "P3",
@@ -1042,81 +1017,6 @@ window.BK_DATA = {
    "value": 3.17
   },
   {
-   "kpi_id": "P2",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2023,
-   "value": 1410
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "P2",
-   "year": 2025,
-   "value": null
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "P4",
-   "year": 2025,
-   "value": 12.1
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "P5",
-   "year": 2025,
-   "value": null
-  },
-  {
    "kpi_id": "T1",
    "year": 2021,
    "value": null
@@ -1240,6 +1140,106 @@ window.BK_DATA = {
    "kpi_id": "W3",
    "year": 2025,
    "value": 68.6
+  },
+  {
+   "kpi_id": "P1",
+   "year": 2021,
+   "value": 63774
+  },
+  {
+   "kpi_id": "P1",
+   "year": 2022,
+   "value": 62343
+  },
+  {
+   "kpi_id": "P1",
+   "year": 2023,
+   "value": 61046
+  },
+  {
+   "kpi_id": "P1",
+   "year": 2024,
+   "value": 59550
+  },
+  {
+   "kpi_id": "P1",
+   "year": 2025,
+   "value": 58377
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2021,
+   "value": 14.3
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2022,
+   "value": 13.6
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2023,
+   "value": 13
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2024,
+   "value": 12.5
+  },
+  {
+   "kpi_id": "P4",
+   "year": 2025,
+   "value": 12.1
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2021,
+   "value": 1654
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2022,
+   "value": 1557
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2023,
+   "value": 1410
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2024,
+   "value": 1297
+  },
+  {
+   "kpi_id": "P2",
+   "year": 2025,
+   "value": 1339
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2024,
+   "value": 29.4
+  },
+  {
+   "kpi_id": "P5",
+   "year": 2025,
+   "value": 29.4
   }
  ],
  "eupmyeon": [

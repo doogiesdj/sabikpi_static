@@ -167,8 +167,14 @@
     });
   }
 
-  function indexLines(kpis) {
-    const years = kpis[0] ? kpis[0].index.map((p) => String(p.year)) : [];
+  function indexLines(allKpis) {
+    // 2021년 기준값이 없는 지표는 선이 모두 비어 범례만 남으므로 뺀다.
+    const kpis = allKpis.filter((k) => k.base != null);
+    if (!kpis.length) {
+      return base({ title: { text: '2021년 실제 값이 있는 지표가 없어 추이를 그릴 수 없습니다', left: 'center', top: 'middle',
+        textStyle: { fontFamily: FONT, fontSize: 14, fontWeight: 'normal', color: C.ink2 } } });
+    }
+    const years = kpis[0].index.map((p) => String(p.year));
     // 한 지표가 크게 튀면(예: 코로나 이후 축제 회복) 나머지가 눌리므로 로그 축으로 바꾼다.
     const maxIndex = Math.max(...kpis.flatMap((k) => k.index.map((p) => p.value ?? 0)));
     const useLog = maxIndex > 250;
@@ -187,16 +193,22 @@
     });
   }
 
-  function roadmapBars(kpis) {
+  function roadmapBars(allKpis) {
+    // 비교할 과거 실제 값이 없거나 목표가 출발점보다 나쁜 쪽인 지표는 진척을 잴 수 없어 뺀다.
+    const kpis = allKpis.filter((k) => k.roadmap != null);
+    if (!kpis.length) {
+      return base({ title: { text: '비교할 과거 실제 값이 없어 진척을 계산할 수 없습니다', left: 'center', top: 'middle',
+        textStyle: { fontFamily: FONT, fontSize: 14, fontWeight: 'normal', color: C.ink2 } } });
+    }
     const val = (k) => Math.max(0, Math.min(100, k.roadmap));
     return base({
-      tooltip: tooltip({ trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: (ps) => { const k = kpis[ps[0].dataIndex]; return `<b>${k.name}</b><br/>2021 ${fmt(k.base, 2)} → 2025 ${fmt(k.actual_2025, 2)} → 2030 목표 ${fmt(k.target_2030, 2)} ${k.unit}<br/>진척 ${fmt(k.roadmap)}%`; } }),
+      tooltip: tooltip({ trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: (ps) => { const k = kpis[ps[0].dataIndex]; return `<b>${k.name}</b><br/>${k.roadmapFrom.year} ${fmt(k.roadmapFrom.value, 2)} → ${k.dataYear} ${fmt(k.actual_2025, 2)} → 2030 목표 ${fmt(k.target_2030, 2)} ${k.unit}<br/>${k.roadmap < 0 ? '출발점보다 나빠져 진척 없음(후퇴)' : `진척 ${fmt(k.roadmap)}%`}`; } }),
       grid: { left: 4, right: 48, top: 8, bottom: 8, containLabel: true },
       xAxis: { type: 'value', max: 100, axisLabel: { ...axisLabel, fontFamily: NUM, formatter: '{value}%' }, splitLine },
       yAxis: { type: 'category', inverse: true, data: kpis.map((k) => k.name), axisLabel: { ...axisLabel, color: C.ink, fontSize: 12, width: 150, overflow: 'break' }, axisTick: { show: false }, axisLine: { show: false } },
       series: [{ type: 'pictorialBar', symbol: 'roundRect', symbolRepeat: true, symbolSize: [8, 16], symbolMargin: 2, symbolClip: true,
         data: kpis.map((k) => ({ value: val(k), itemStyle: { color: C.forest } })), z: 3,
-        label: { show: true, position: 'right', fontFamily: NUM, fontSize: 12.5, color: C.ink, formatter: (p) => `${fmt(kpis[p.dataIndex].roadmap)}%` } },
+        label: { show: true, position: 'right', fontFamily: NUM, fontSize: 12.5, color: C.ink, formatter: (p) => (kpis[p.dataIndex].roadmap < 0 ? '후퇴' : `${fmt(kpis[p.dataIndex].roadmap)}%`) } },
       { type: 'pictorialBar', symbol: 'roundRect', symbolRepeat: true, symbolSize: [8, 16], symbolMargin: 2, silent: true, tooltip: { show: false },
         data: kpis.map(() => ({ value: 100, itemStyle: { color: '#E3E9E3' } })), z: 1, barGap: '-100%' }],
     });
