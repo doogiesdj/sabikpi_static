@@ -92,16 +92,16 @@ window.BK_DATA = {
    "name": "연간 관광객 수",
    "unit": "만명",
    "direction": "up",
-   "actual_2025": 365.3,
-   "target_2025": 347,
-   "target_2030": 467,
-   "source": "한국관광데이터랩 2025 주요관광지점 입장객통계(투데이충남 2026-11-05 보도)",
+   "actual_2025": 1141.9,
+   "target_2025": 1084,
+   "target_2030": 1459,
+   "source": "한국관광데이터랩 지역별 관광현황(방문자 수·연인원·외지인)",
    "definition": "주요 관광지점 입장객 및 이동통신 기반 방문객",
    "rationale": "백제역사유적지구(유네스코 세계유산) 보유 — 핵심 성장 동력",
    "is_real": true,
    "data_year": 2025,
-   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=479600",
-   "real_note": "부여군 주요관광지점 입장객 합계 365만3079명. 이동통신 기반 방문객 수가 아니라 관광지점 입장객 기준"
+   "source_url": "https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do",
+   "real_note": "이동통신 기반 외지인 방문자 11419345명(연인원). 주요관광지점 입장객(2025년 365.3만명)과는 집계 방식이 다름"
   },
   {
    "kpi_id": "T2",
@@ -109,14 +109,16 @@ window.BK_DATA = {
    "name": "숙박(체류형) 관광객 비율",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 9.4,
-   "target_2025": 11,
-   "target_2030": 15,
-   "source": "한국관광데이터랩 체류 분석",
+   "actual_2025": 11.4,
+   "target_2025": 13.3,
+   "target_2030": 18.2,
+   "source": "한국관광데이터랩 지역별 관광현황(숙박 방문자 비율·외지인)",
    "definition": "전체 관광객 중 1박 이상 머문 관광객 비율",
    "rationale": "당일치기 위주 관광을 체류형으로 바꿔 지역소비 확대",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2025,
+   "source_url": "https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do",
+   "real_note": "연간 외지인 방문자 9621753명 중 숙박 방문자 비율(평균 숙박일 2.64일)"
   },
   {
    "kpi_id": "T3",
@@ -141,16 +143,16 @@ window.BK_DATA = {
    "name": "백제문화제 방문객",
    "unit": "만명",
    "direction": "up",
-   "actual_2025": 106,
-   "target_2025": 98.1,
-   "target_2030": 118,
-   "source": "부여군 발표(뉴시스 2024-10-07 보도)",
+   "actual_2025": 95,
+   "target_2025": 88,
+   "target_2030": 106,
+   "source": "부여군 발표(뉴시스 2025-10-13 보도)",
    "definition": "백제문화제 기간 중 행사장 방문객",
    "rationale": "부여·공주 공동 개최 대표 축제의 집객력",
    "is_real": true,
-   "data_year": 2024,
-   "source_url": "https://mobile.newsis.com/view/NISX20241007_0002911124",
-   "real_note": "제70회 백제문화제 전체 행사장 관람객 잠정 집계"
+   "data_year": 2025,
+   "source_url": "https://mobile.newsis.com/view/NISX20251013_0003360030",
+   "real_note": "제71회 백제문화제 관람객 잠정 집계. 2026년 제72회는 71만명(추정치)"
   },
   {
    "kpi_id": "T5",
@@ -492,31 +494,6 @@ window.BK_DATA = {
  ],
  "trend": [
   {
-   "kpi_id": "T2",
-   "year": 2021,
-   "value": 6.8
-  },
-  {
-   "kpi_id": "T2",
-   "year": 2022,
-   "value": 7.4
-  },
-  {
-   "kpi_id": "T2",
-   "year": 2023,
-   "value": 8.2
-  },
-  {
-   "kpi_id": "T2",
-   "year": 2024,
-   "value": 8.7
-  },
-  {
-   "kpi_id": "T2",
-   "year": 2025,
-   "value": 9.4
-  },
-  {
    "kpi_id": "T5",
    "year": 2021,
    "value": 78.2
@@ -792,31 +769,6 @@ window.BK_DATA = {
    "value": 0.61
   },
   {
-   "kpi_id": "T4",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "T4",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "T4",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "T4",
-   "year": 2024,
-   "value": 106
-  },
-  {
-   "kpi_id": "T4",
-   "year": 2025,
-   "value": null
-  },
-  {
    "kpi_id": "A1",
    "year": 2021,
    "value": null
@@ -1017,31 +969,6 @@ window.BK_DATA = {
    "value": 3.17
   },
   {
-   "kpi_id": "T1",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "T1",
-   "year": 2025,
-   "value": 365.3
-  },
-  {
    "kpi_id": "T3",
    "year": 2021,
    "value": null
@@ -1240,6 +1167,81 @@ window.BK_DATA = {
    "kpi_id": "P5",
    "year": 2025,
    "value": 29.4
+  },
+  {
+   "kpi_id": "T2",
+   "year": 2021,
+   "value": 13.2
+  },
+  {
+   "kpi_id": "T2",
+   "year": 2022,
+   "value": 14.1
+  },
+  {
+   "kpi_id": "T2",
+   "year": 2023,
+   "value": 14.4
+  },
+  {
+   "kpi_id": "T2",
+   "year": 2024,
+   "value": 12.9
+  },
+  {
+   "kpi_id": "T2",
+   "year": 2025,
+   "value": 11.4
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2021,
+   "value": 1018.4
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2022,
+   "value": 1102.4
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2023,
+   "value": 1078.2
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2024,
+   "value": 1005.8
+  },
+  {
+   "kpi_id": "T1",
+   "year": 2025,
+   "value": 1141.9
+  },
+  {
+   "kpi_id": "T4",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "T4",
+   "year": 2022,
+   "value": 40
+  },
+  {
+   "kpi_id": "T4",
+   "year": 2023,
+   "value": 140.9
+  },
+  {
+   "kpi_id": "T4",
+   "year": 2024,
+   "value": 106
+  },
+  {
+   "kpi_id": "T4",
+   "year": 2025,
+   "value": 95
   }
  ],
  "eupmyeon": [
@@ -1375,62 +1377,62 @@ window.BK_DATA = {
  "tourism": [
   {
    "month": 1,
-   "visitors": 22.6,
+   "visitors": 20.1,
    "event": ""
   },
   {
    "month": 2,
-   "visitors": 25.7,
+   "visitors": 14.4,
    "event": ""
   },
   {
    "month": 3,
-   "visitors": 39.1,
+   "visitors": 19.5,
    "event": ""
   },
   {
    "month": 4,
-   "visitors": 58.6,
-   "event": "봄꽃·궁남지"
+   "visitors": 22.7,
+   "event": ""
   },
   {
    "month": 5,
-   "visitors": 61.7,
+   "visitors": 28.2,
    "event": ""
   },
   {
    "month": 6,
-   "visitors": 42.2,
+   "visitors": 23.4,
    "event": ""
   },
   {
    "month": 7,
-   "visitors": 56.5,
+   "visitors": 23.3,
    "event": "서동연꽃축제"
   },
   {
    "month": 8,
-   "visitors": 37,
+   "visitors": 22.6,
    "event": ""
   },
   {
    "month": 9,
-   "visitors": 45.2,
+   "visitors": 21.4,
    "event": ""
   },
   {
    "month": 10,
-   "visitors": 84.4,
+   "visitors": 40.4,
    "event": "백제문화제"
   },
   {
    "month": 11,
-   "visitors": 48.3,
+   "visitors": 26.7,
    "event": ""
   },
   {
    "month": 12,
-   "visitors": 26.7,
+   "visitors": 16.5,
    "event": ""
   }
  ],
@@ -1924,9 +1926,221 @@ window.BK_DATA = {
    "definition": "다시 방문하겠다는 응답 비율"
   }
  ],
+ "living": [
+  {
+   "ym": "202401",
+   "total": 215492,
+   "registered": 60869,
+   "staying": 153002,
+   "foreign": 1621
+  },
+  {
+   "ym": "202402",
+   "total": 298054,
+   "registered": 60731,
+   "staying": 235689,
+   "foreign": 1634
+  },
+  {
+   "ym": "202403",
+   "total": 268108,
+   "registered": 60561,
+   "staying": 205888,
+   "foreign": 1659
+  },
+  {
+   "ym": "202404",
+   "total": 303834,
+   "registered": 60408,
+   "staying": 241736,
+   "foreign": 1690
+  },
+  {
+   "ym": "202405",
+   "total": 315851,
+   "registered": 60245,
+   "staying": 253830,
+   "foreign": 1776
+  },
+  {
+   "ym": "202406",
+   "total": 295271,
+   "registered": 60156,
+   "staying": 233264,
+   "foreign": 1851
+  },
+  {
+   "ym": "202407",
+   "total": 284770,
+   "registered": 60039,
+   "staying": 222881,
+   "foreign": 1850
+  },
+  {
+   "ym": "202408",
+   "total": 281881,
+   "registered": 59948,
+   "staying": 220069,
+   "foreign": 1864
+  },
+  {
+   "ym": "202409",
+   "total": 358676,
+   "registered": 59823,
+   "staying": 296959,
+   "foreign": 1894
+  },
+  {
+   "ym": "202410",
+   "total": 365831,
+   "registered": 59727,
+   "staying": 304181,
+   "foreign": 1923
+  },
+  {
+   "ym": "202411",
+   "total": 316645,
+   "registered": 59638,
+   "staying": 255077,
+   "foreign": 1930
+  },
+  {
+   "ym": "202412",
+   "total": 223359,
+   "registered": 59550,
+   "staying": 161984,
+   "foreign": 1825
+  },
+  {
+   "ym": "202501",
+   "total": 262463,
+   "registered": 59484,
+   "staying": 201239,
+   "foreign": 1740
+  },
+  {
+   "ym": "202502",
+   "total": 204714,
+   "registered": 59294,
+   "staying": 143705,
+   "foreign": 1715
+  },
+  {
+   "ym": "202503",
+   "total": 255978,
+   "registered": 59215,
+   "staying": 195018,
+   "foreign": 1745
+  },
+  {
+   "ym": "202504",
+   "total": 287899,
+   "registered": 59110,
+   "staying": 227034,
+   "foreign": 1755
+  },
+  {
+   "ym": "202505",
+   "total": 342625,
+   "registered": 58982,
+   "staying": 281771,
+   "foreign": 1872
+  },
+  {
+   "ym": "202506",
+   "total": 294931,
+   "registered": 58874,
+   "staying": 234115,
+   "foreign": 1942
+  },
+  {
+   "ym": "202507",
+   "total": 294281,
+   "registered": 58797,
+   "staying": 233427,
+   "foreign": 2057
+  },
+  {
+   "ym": "202508",
+   "total": 286648,
+   "registered": 58712,
+   "staying": 225885,
+   "foreign": 2051
+  },
+  {
+   "ym": "202509",
+   "total": 274412,
+   "registered": 58638,
+   "staying": 213706,
+   "foreign": 2068
+  },
+  {
+   "ym": "202510",
+   "total": 464774,
+   "registered": 58529,
+   "staying": 404160,
+   "foreign": 2085
+  },
+  {
+   "ym": "202511",
+   "total": 327830,
+   "registered": 58477,
+   "staying": 267326,
+   "foreign": 2027
+  },
+  {
+   "ym": "202512",
+   "total": 225577,
+   "registered": 58377,
+   "staying": 165215,
+   "foreign": 1985
+  },
+  {
+   "ym": "202601",
+   "total": 216746,
+   "registered": 58223,
+   "staying": 156549,
+   "foreign": 1974
+  },
+  {
+   "ym": "202602",
+   "total": 300805,
+   "registered": 58036,
+   "staying": 240797,
+   "foreign": 1972
+  },
+  {
+   "ym": "202603",
+   "total": 253037,
+   "registered": 57984,
+   "staying": 192958,
+   "foreign": 2095
+  },
+  {
+   "ym": "202604",
+   "total": 302284,
+   "registered": 57907,
+   "staying": 242144,
+   "foreign": 2233
+  },
+  {
+   "ym": "202605",
+   "total": 369833,
+   "registered": 57822,
+   "staying": 309666,
+   "foreign": 2345
+  },
+  {
+   "ym": "202606",
+   "total": 288164,
+   "registered": 57762,
+   "staying": 228063,
+   "foreign": 2339
+  }
+ ],
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 19
+  "realCount": 20
  }
 };

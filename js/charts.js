@@ -266,10 +266,37 @@
     });
   }
 
+  // 월별 생활인구: 주민등록인구 위에 체류인구·외국인을 쌓아, 머무는 사람이 언제 몰리는지 보여 준다.
+  function livingMonthly(rows) {
+    const man = (v) => Math.round(v / 1000) / 10; // 명 → 만명(소수 1자리)
+    const label = (ym) => `${ym.slice(2, 4)}.${Number(ym.slice(4))}`;
+    const peak = rows.reduce((a, r) => (r.total > a.total ? r : a), rows[0] || { total: 0 });
+    const stack = (name, key, color, extra = {}) => ({ name, type: 'bar', stack: 'p', barWidth: '62%',
+      data: rows.map((r) => man(r[key])), itemStyle: { color }, emphasis: { focus: 'series' }, ...extra });
+    return base({
+      color: [C.forest, C.pine, C.gold],
+      tooltip: tooltip({ trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: (ps) => { const r = rows[ps[0].dataIndex];
+        return `<b>20${label(r.ym).replace('.', '년 ')}월 생활인구 ${fmt(r.total, 0)}명</b><br/>주민등록 ${fmt(r.registered, 0)} · 외국인 ${fmt(r.foreign, 0)} · 체류 ${fmt(r.staying, 0)}<br/>등록인구의 ${fmt(r.total / r.registered)}배`; } }),
+      legend: { top: 0, left: 0, textStyle: { fontFamily: FONT, color: C.ink2, fontSize: 11.5 }, itemWidth: 12, itemHeight: 12 },
+      grid: { left: 4, right: 12, top: 44, bottom: 4, containLabel: true },
+      xAxis: { type: 'category', data: rows.map((r) => label(r.ym)), axisLabel: { ...axisLabel, fontFamily: NUM, interval: 2 }, axisTick: { show: false }, axisLine: { lineStyle: { color: C.line } } },
+      yAxis: { type: 'value', name: '만명', nameTextStyle: { fontFamily: FONT, color: C.ink2 }, axisLabel: { ...axisLabel, fontFamily: NUM }, splitLine },
+      series: [
+        stack('주민등록인구', 'registered', C.forest),
+        stack('외국인', 'foreign', C.pine),
+        stack('체류인구', 'staying', C.gold, {
+          itemStyle: { color: C.gold, borderRadius: [4, 4, 0, 0] },
+          markPoint: { symbol: 'pin', symbolSize: 0, silent: true, data: [{ coord: [label(peak.ym), man(peak.total)],
+            label: { show: true, position: 'top', formatter: `최고 ${fmt(man(peak.total))}만`, color: C.crimson, fontFamily: NUM, fontSize: 12.5 } }] },
+        }),
+      ],
+    });
+  }
+
   function tourismBars(rows) {
     const avg = rows.reduce((s, r) => s + r.visitors, 0) / (rows.length || 1);
     return base({
-      tooltip: tooltip({ trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: (ps) => { const r = rows[ps[0].dataIndex]; return `<b>${r.month}월${r.event ? ` · ${r.event}` : ''}</b><br/>관광객 ${fmt(r.visitors)}만명`; } }),
+      tooltip: tooltip({ trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: (ps) => { const r = rows[ps[0].dataIndex]; return `<b>${r.month}월${r.event ? ` · ${r.event}` : ''}</b><br/>방문객(체류인구) ${fmt(r.visitors)}만명`; } }),
       grid: { left: 4, right: 12, top: 40, bottom: 4, containLabel: true },
       xAxis: { type: 'category', data: rows.map((r) => `${r.month}월`), axisLabel: { ...axisLabel, color: C.ink }, axisTick: { show: false }, axisLine: { lineStyle: { color: C.line } } },
       yAxis: { type: 'value', name: '만명', nameTextStyle: { fontFamily: FONT, color: C.ink2 }, axisLabel: { ...axisLabel, fontFamily: NUM }, splitLine },
@@ -301,7 +328,7 @@
         label: { overflow: 'none', formatter: (p) => `{n|${p.name}}\n{p|${fmt(p.percent, 1)}%}`, rich: { n: { fontFamily: FONT, color: C.ink, fontSize: 12, lineHeight: 18 }, p: { fontFamily: NUM, fontSize: 16, color: C.ink, lineHeight: 22 } } },
         labelLine: { length: 12, length2: 10, lineStyle: { color: C.mute } },
         data: [...fest.map((r, i) => ({ name: r.event, value: r.visitors, itemStyle: { color: shades[i % shades.length] } })),
-          { name: '그 밖의 9개월', value: Math.round(other * 10) / 10, itemStyle: { color: '#DCE3DC' } }] }],
+          { name: `그 밖의 ${rows.length - fest.length}개월`, value: Math.round(other * 10) / 10, itemStyle: { color: '#DCE3DC' } }] }],
     });
   }
 
@@ -346,6 +373,6 @@
     gaugeOverall, statusDonut, kpiRose, domainRadar, statusStack, gapBars, improvementHeatmap,
     sparkline, rateBars, indexLines, roadmapBars, miniGauge,
     eupmyeonBar, eupmyeonScatter, agingPictorial, populationCompare,
-    tourismBars, tourismPolar, festivalShare, cropsTreemap, cropsRose,
+    livingMonthly, tourismBars, tourismPolar, festivalShare, cropsTreemap, cropsRose,
   });
 })();

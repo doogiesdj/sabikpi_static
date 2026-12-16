@@ -93,6 +93,12 @@
     </article>`;
   }
 
+  // 월별 생활인구 카드 제목: 가장 많이 머문 달을 짚어 준다.
+  function livingTitle(rows) {
+    const peak = rows.reduce((a, r) => (r.total > a.total ? r : a), rows[0]);
+    return `생활인구가 가장 많았던 달은 ${peak.ym.slice(0, 4)}년 ${Number(peak.ym.slice(4))}월(${fmt(peak.total / 10000)}만 명)`;
+  }
+
   function domainSpecials(d, m) {
     const p1 = m.kpis.find((k) => k.kpi_id === 'P1'); const p5 = m.kpis.find((k) => k.kpi_id === 'P5');
     const festSum = m.tourism.filter((r) => r.event).reduce((s, r) => s + r.visitors, 0);
@@ -108,15 +114,16 @@
         ['pcompare', 6, `머무는 사람은 등록인구의 ${fmt(p5.actual_2025 * 10000 / p1.actual_2025)}배`, '월평균 생활인구 가운데 등록 주민의 비중', 280],
         ['aging', 6, `주민 100명 중 ${fmt(m.agingRate)}명이 65세 이상`, '사람 하나가 주민 1%', 280],
         ['ebar', 12, '읍·면별 인구', '막대 색이 진할수록 고령화율이 높음(세로축 로그)', 340],
+        ...(m.living.length ? [['living', 12, livingTitle(m.living), '주민등록인구 위에 외국인·체류인구(월 1회 3시간 이상 머문 사람)를 쌓은 값. 출처: 국가데이터처 시군구별 생활인구', 340]] : []),
       ],
       tour: [
         ...(hasGeo ? [
           ['tmap', 5, '부여군 주요 관광지', '붉은 점선 상자가 오른쪽 확대 지도 범위. 관광지를 누르면 지표가 열립니다', 460],
           ['tzoom', 7, `부여읍 일대, 가장 많이 찾은 곳은 ${topPoi.name}`, '원 크기는 2025년 방문객(목업), 붉은 원이 상위 3곳. 위치: OpenStreetMap', 460],
         ] : []),
-        ['tbars', 8, '월별 관광객과 축제', '진한 막대가 축제가 열린 달', 340],
+        ['tbars', 8, '2025년 월별 방문객과 축제', '진한 막대가 축제가 열린 달. 방문객은 생활인구의 체류인구(부여군 밖에 살며 그 달 3시간 이상 머문 사람, 국가데이터처)', 340],
         ['tpolar', 4, '관광 달력', '12시 방향 1월부터 시계 방향', 340],
-        ['fshare', 6, `축제 3개월이 연간 관광객의 ${fmt(festSum / total * 100)}%`, '축제가 열린 달의 비중', 320],
+        ['fshare', 6, `축제 ${m.tourism.filter((r) => r.event).length}개월이 연간 방문객의 ${fmt(festSum / total * 100)}%`, '축제가 열린 달의 비중(월별 체류인구 합 기준)', 320],
       ],
       agri: [
         ['ctree', 7, `굿뜨래 매출 1위는 ${topCrop.crop}`, '면적이 품목별 매출(억원). 품목 구성은 예시 값', 340],
@@ -124,6 +131,7 @@
       ],
     };
     const options = {
+      living: () => CH.livingMonthly(m.living),
       pcompare: () => CH.populationCompare(p1.actual_2025, p5.actual_2025 * 10000),
       aging: () => CH.agingPictorial(m.agingRate), scatter: () => CH.eupmyeonScatter(m.eupmyeon), ebar: () => CH.eupmyeonBar(m.eupmyeon),
       tbars: () => CH.tourismBars(m.tourism), tpolar: () => CH.tourismPolar(m.tourism), fshare: () => CH.festivalShare(m.tourism),

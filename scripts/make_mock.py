@@ -183,8 +183,12 @@ MONTHS = [(1, 22, ""), (2, 25, ""), (3, 38, ""), (4, 57, "봄꽃·궁남지"), (
 scale = 548 / sum(m[1] for m in MONTHS)
 mv = [round(m[1] * scale, 1) for m in MONTHS]
 mv[9] = round(mv[9] + 548 - sum(mv), 1)
-write_csv("tourism_monthly.csv", ["month", "visitors", "event"],
-          [[m[0], v, m[2]] for m, v in zip(MONTHS, mv)])
+# 실제 값(fetch_living.py 가 만든 체류인구 기준)이 있으면 예시 값으로 덮어쓰지 않는다.
+if (OUT / "tourism_monthly.csv").exists():
+    print("tourism_monthly.csv 는 실제 값이 있어 건너뜀 (scripts/fetch_living.py 로 갱신)")
+else:
+    write_csv("tourism_monthly.csv", ["month", "visitors", "event"],
+              [[m[0], v, m[2]] for m, v in zip(MONTHS, mv)])
 
 # 굿뜨래 품목별 매출(억원) — 합계가 A2 실적(2,960억원)과 일치
 CROPS = [("수박", 620), ("방울토마토", 540), ("양송이버섯", 380), ("멜론", 290),

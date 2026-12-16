@@ -16,14 +16,17 @@
 | `data/kpi.csv`, `data/kpi_trend.csv` | 지표 정의와 2021~2025 값 (예시 값) |
 | `data/kpi_real.csv` | 공개 통계로 확인한 실제 값과 출처. 있으면 예시 값을 덮어씀 |
 | `data/poi_kpi.csv` | 관광지별 KPI (예시 값) |
-| `data/eupmyeon.csv`, `tourism_monthly.csv`, `goodtrae_crops.csv` | 보조 차트용 예시 값 |
+| `data/living_monthly.csv` | 부여군 월별 생활인구(국가데이터처, 2024년 1월~) |
+| `data/tourism_monthly.csv` | 2025년 월별 방문객 = 생활인구의 체류인구(`fetch_living.py`가 함께 생성) |
+| `data/eupmyeon.csv`, `goodtrae_crops.csv` | 보조 차트용 예시 값 |
 
-현재 30개 중 19개 지표가 실제 값이며, 나머지 지표와 모든 목표치는 예시 값입니다.
+현재 30개 중 20개 지표가 실제 값이며, 나머지 지표와 모든 목표치는 예시 값입니다.
 
 ## 다시 만들기
 
 ```bash
 python scripts/make_mock.py          # 예시 CSV 생성
+python scripts/fetch_living.py       # 월별 생활인구·방문객 다시 받기 → data/living_monthly.csv, tourism_monthly.csv
 python scripts/build_data.py         # CSV(+ kpi_real.csv) → js/data.js
 python scripts/build_geo.py <행정동 geojson>   # 경계·관광지 좌표 → js/geo.js
 ```

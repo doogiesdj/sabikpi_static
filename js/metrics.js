@@ -119,7 +119,7 @@
     return Object.freeze({
       kpis, domains, overall,
       agingRate: pop ? round1((aged / pop) * 100) : null,
-      eupmyeon: raw.eupmyeon, tourism: raw.tourism, crops: raw.crops, poiSites,
+      eupmyeon: raw.eupmyeon, tourism: raw.tourism, living: raw.living || [], crops: raw.crops, poiSites,
     });
   }
 

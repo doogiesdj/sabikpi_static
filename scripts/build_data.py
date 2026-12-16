@@ -21,6 +21,7 @@ NUMERIC = {
     "tourism_monthly.csv": {"month", "visitors"},
     "goodtrae_crops.csv": {"sales"},
     "poi_kpi.csv": {"actual_2025", "target_2025"},
+    "living_monthly.csv": {"total", "registered", "staying", "foreign"},
 }
 KEYS = {
     "kpi.csv": "kpi",
@@ -29,6 +30,7 @@ KEYS = {
     "tourism_monthly.csv": "tourism",
     "goodtrae_crops.csv": "crops",
     "poi_kpi.csv": "poiKpi",
+    "living_monthly.csv": "living",
 }
 
 
