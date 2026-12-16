@@ -194,16 +194,16 @@ window.BK_DATA = {
    "name": "굿뜨래 브랜드 매출",
    "unit": "억원",
    "direction": "up",
-   "actual_2025": 3092,
-   "target_2025": 2925,
-   "target_2030": 3656,
-   "source": "부여군 굿뜨래 품질경영 평가 결과(아주경제 2024-01-04 보도)",
+   "actual_2025": 3403,
+   "target_2025": 3219,
+   "target_2030": 4024,
+   "source": "부여군 발표(농수축산신문 2025-04-02 보도)",
    "definition": "굿뜨래 공동브랜드 인증 농산물 판매액",
    "rationale": "부여 대표 농산물 브랜드의 시장 경쟁력",
    "is_real": true,
-   "data_year": 2023,
-   "source_url": "https://www.ajunews.com/view/20240104102208947",
-   "real_note": "굿뜨래 농산물·가공식품 매출. 여러 언론 일치"
+   "data_year": 2024,
+   "source_url": "https://www.aflnews.co.kr/news/articleView.html?idxno=292749",
+   "real_note": "브랜드 20주년 '현재 연간 매출'로 보도돼 기준 연도가 기사에 없음. 2025년 4월 보도라 2024년 값으로 둠"
   },
   {
    "kpi_id": "A3",
@@ -679,22 +679,22 @@ window.BK_DATA = {
   {
    "kpi_id": "A1",
    "year": 2021,
-   "value": null
+   "value": 4764
   },
   {
    "kpi_id": "A1",
    "year": 2022,
-   "value": null
+   "value": 4548
   },
   {
    "kpi_id": "A1",
    "year": 2023,
-   "value": null
+   "value": 5057
   },
   {
    "kpi_id": "A1",
    "year": 2024,
-   "value": null
+   "value": 4882
   },
   {
    "kpi_id": "A1",
@@ -709,7 +709,7 @@ window.BK_DATA = {
   {
    "kpi_id": "A2",
    "year": 2022,
-   "value": null
+   "value": 2790
   },
   {
    "kpi_id": "A2",
@@ -719,7 +719,7 @@ window.BK_DATA = {
   {
    "kpi_id": "A2",
    "year": 2024,
-   "value": null
+   "value": 3403
   },
   {
    "kpi_id": "A2",
