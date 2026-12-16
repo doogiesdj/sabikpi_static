@@ -398,16 +398,16 @@ window.BK_DATA = {
    "name": "응급실 30분 내 도달 인구",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 91.6,
-   "target_2025": 95.3,
+   "actual_2025": 92.3,
+   "target_2025": 96,
    "target_2030": 100,
-   "source": "국립중앙의료원 헬스맵 공공보건의료 통계(공공데이터포털)",
+   "source": "국립중앙의료원 헬스맵 지역지표(RA27 응급의료기관 30분 접근성 취약 인구율)",
    "definition": "응급실(응급의료기관)까지 30분 내 도달 가능한 인구 비율(100 − 응급실 30분 접근성취약인구율)",
    "rationale": "면 지역 의료 공백 해소",
    "is_real": true,
-   "data_year": 2023,
-   "source_url": "https://www.data.go.kr/data/15154171/fileData.do",
-   "real_note": "응급실(30분) 접근성취약인구율 8.4%를 뺀 값. 충남 평균 94.3%. 지역응급의료센터(30분) 기준으로는 35.4%(취약 64.6%)"
+   "data_year": 2024,
+   "source_url": "https://www.healthmap.or.kr/indicator/",
+   "real_note": "100 − 접근성 취약 인구율 7.72%"
   },
   {
    "kpi_id": "W5",
@@ -1142,31 +1142,6 @@ window.BK_DATA = {
    "value": null
   },
   {
-   "kpi_id": "W4",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2023,
-   "value": 91.6
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2025,
-   "value": null
-  },
-  {
    "kpi_id": "W5",
    "year": 2021,
    "value": null
@@ -1263,6 +1238,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "V3",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2021,
+   "value": 93.7
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2022,
+   "value": 90.8
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2023,
+   "value": 91.6
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2024,
+   "value": 92.3
+  },
+  {
+   "kpi_id": "W4",
    "year": 2025,
    "value": null
   }

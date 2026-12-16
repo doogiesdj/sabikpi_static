@@ -97,7 +97,6 @@ V4,2022,9,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.
 V4,2023,13,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 237건·부상 320명. 조회 연도 2023년
 V4,2024,11,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 226건·부상 285명. 조회 연도 2024년
 W2,2026,86,부여군 발표(아주경제 2026-06-01 보도),https://www.ajunews.com/view/20260601121407506,"현재까지 누적 86가구에 맞춤형 통합돌봄 서비스 제공. 집계 시작 시점은 밝히지 않음(시범사업 2025년 7월 시작)"
-W4,2023,91.6,국립중앙의료원 헬스맵 공공보건의료 통계(공공데이터포털),https://www.data.go.kr/data/15154171/fileData.do,"응급실(30분) 접근성취약인구율 8.4%를 뺀 값. 충남 평균 94.3%. 지역응급의료센터(30분) 기준으로는 35.4%(취약 64.6%)"
 W5,2024,31.4,보건복지부 응급안전안심서비스 대상자 기본정보(공공데이터포털)·부여 통계연보,https://www.data.go.kr/data/15128127/fileData.do,"65세 이상 대상자 2913명(2024-05-20 기준) ÷ 독거노인 9271명(부여 통계연보 2023년 말). 기준 시점이 5개월 다름. 장애인 포함 전체 대상자는 2978명"
 V1,2021,656.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 611.1천t. 2018년 기준 670.7천t"
 V1,2022,629.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 525.8천t. 2018년 기준 670.7천t"
@@ -109,3 +108,7 @@ V3,2021,16.5,환경부·한국환경공단 전국 폐기물 발생 및 처리현
 V3,2022,18.3,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 18,211.5톤 중 재활용 3,339.2톤"
 V3,2023,19.8,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 18,178.1톤 중 재활용 3,592.4톤"
 V3,2024,29.9,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 16,256.5톤 중 재활용 4,863.7톤"
+W4,2021,93.7,국립중앙의료원 헬스맵 지역지표(RA27 응급의료기관 30분 접근성 취약 인구율),https://www.healthmap.or.kr/indicator/,"100 − 접근성 취약 인구율 6.29%. 충남 취약 인구율 4.93%"
+W4,2022,90.8,국립중앙의료원 헬스맵 지역지표(RA27 응급의료기관 30분 접근성 취약 인구율),https://www.healthmap.or.kr/indicator/,"100 − 접근성 취약 인구율 9.23%. 충남 취약 인구율 6.25%"
+W4,2023,91.6,국립중앙의료원 헬스맵 지역지표(RA27 응급의료기관 30분 접근성 취약 인구율),https://www.healthmap.or.kr/indicator/,"100 − 접근성 취약 인구율 8.42%. 충남 취약 인구율 7.1%. 공공데이터포털 HealthMap 데이터셋(2023) 값과 같음"
+W4,2024,92.3,국립중앙의료원 헬스맵 지역지표(RA27 응급의료기관 30분 접근성 취약 인구율),https://www.healthmap.or.kr/indicator/,"100 − 접근성 취약 인구율 7.72%"
