@@ -314,8 +314,8 @@ window.BK_DATA = {
    "unit": "%",
    "direction": "up",
    "actual_2025": 100,
-   "target_2025": 109,
-   "target_2030": 128,
+   "target_2025": 100,
+   "target_2030": 100,
    "source": "부여군청 산업(농공)단지현황",
    "definition": "조성된 산업단지 면적 중 분양 완료 비율",
    "rationale": "기업 유치와 일자리 창출의 선행 지표",
@@ -398,14 +398,16 @@ window.BK_DATA = {
    "name": "응급실 30분 내 도달 인구",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 86.5,
-   "target_2025": 90,
-   "target_2030": 95,
-   "source": "국립중앙의료원 응급의료 접근성",
-   "definition": "응급의료기관까지 30분 내 도달 가능한 인구 비율",
+   "actual_2025": 91.6,
+   "target_2025": 95.3,
+   "target_2030": 100,
+   "source": "국립중앙의료원 헬스맵 공공보건의료 통계(공공데이터포털)",
+   "definition": "응급실(응급의료기관)까지 30분 내 도달 가능한 인구 비율(100 − 응급실 30분 접근성취약인구율)",
    "rationale": "면 지역 의료 공백 해소",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2023,
+   "source_url": "https://www.data.go.kr/data/15154171/fileData.do",
+   "real_note": "응급실(30분) 접근성취약인구율 8.4%를 뺀 값. 충남 평균 94.3%. 지역응급의료센터(30분) 기준으로는 35.4%(취약 64.6%)"
   },
   {
    "kpi_id": "W5",
@@ -503,31 +505,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "W4",
-   "year": 2021,
-   "value": 82
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2022,
-   "value": 83.1
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2023,
-   "value": 84.3
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2024,
-   "value": 85.3
-  },
-  {
-   "kpi_id": "W4",
-   "year": 2025,
-   "value": 86.5
-  },
   {
    "kpi_id": "W5",
    "year": 2021,
@@ -1250,6 +1227,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "W2",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2023,
+   "value": 91.6
+  },
+  {
+   "kpi_id": "W4",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "W4",
    "year": 2025,
    "value": null
   }
@@ -2151,6 +2153,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 25
+  "realCount": 26
  }
 };

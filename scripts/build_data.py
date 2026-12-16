@@ -102,6 +102,8 @@ def apply_real(kpis: list[dict], trend: list[dict], real: dict[str, list[dict]])
         scale = latest["value"] / k["actual_2025"] if k["actual_2025"] else 1
         is_count = k["unit"].startswith("명") and isinstance(latest["value"], int) and abs(latest["value"]) < 100  # 사망자 같은 작은 인원 수는 정수로(출산율 제외)
         targets = {f: round(k[f] * scale) if is_count else scaled(k[f] * scale) for f in ("target_2025", "target_2030")}
+        if k["unit"] == "%":  # 비율은 100%를 넘을 수 없다
+            targets = {f: min(v, 100) for f, v in targets.items()}
         new_kpis.append({**k, **targets, "actual_2025": latest["value"], "is_real": True, "data_year": latest["year"],
                          "source": latest["source_name"] or k["source"], "source_url": latest["source_url"],
                          "real_note": latest["note"]})
