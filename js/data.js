@@ -361,17 +361,19 @@ window.BK_DATA = {
   {
    "kpi_id": "W2",
    "domain": "복지·보건",
-   "name": "통합돌봄 서비스 이용자",
-   "unit": "명",
+   "name": "통합돌봄 서비스 제공 가구(누적)",
+   "unit": "가구",
    "direction": "up",
-   "actual_2025": 1560,
-   "target_2025": 1500,
-   "target_2030": 2500,
-   "source": "부여군 지역사회통합돌봄 실적",
-   "definition": "의료·요양·돌봄 연계서비스 이용 인원",
-   "rationale": "살던 곳에서 노후를 보내는 돌봄 체계",
-   "is_real": false,
-   "data_year": 2025
+   "actual_2025": 86,
+   "target_2025": 82.7,
+   "target_2030": 138,
+   "source": "부여군 발표(아주경제 2026-06-01 보도)",
+   "definition": "통합돌봄 체계로 맞춤형 서비스를 제공한 가구 수(누적)",
+   "rationale": "살던 곳에서 노후를 보내는 돌봄 체계 — 이용 인원이 공개되지 않아 부여군이 발표한 누적 제공 가구로 본다",
+   "is_real": true,
+   "data_year": 2026,
+   "source_url": "https://www.ajunews.com/view/20260601121407506",
+   "real_note": "현재까지 누적 86가구에 맞춤형 통합돌봄 서비스 제공. 집계 시작 시점은 밝히지 않음(시범사업 2025년 7월 시작)"
   },
   {
    "kpi_id": "W3",
@@ -501,31 +503,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "W2",
-   "year": 2021,
-   "value": 820
-  },
-  {
-   "kpi_id": "W2",
-   "year": 2022,
-   "value": 988
-  },
-  {
-   "kpi_id": "W2",
-   "year": 2023,
-   "value": 1210
-  },
-  {
-   "kpi_id": "W2",
-   "year": 2024,
-   "value": 1353
-  },
-  {
-   "kpi_id": "W2",
-   "year": 2025,
-   "value": 1560
-  },
   {
    "kpi_id": "W4",
    "year": 2021,
@@ -1250,6 +1227,31 @@ window.BK_DATA = {
    "kpi_id": "T3",
    "year": 2025,
    "value": 17316
+  },
+  {
+   "kpi_id": "W2",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "W2",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "W2",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "W2",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "W2",
+   "year": 2025,
+   "value": null
   }
  ],
  "eupmyeon": [
@@ -2149,6 +2151,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 24
+  "realCount": 25
  }
 };
