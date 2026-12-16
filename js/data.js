@@ -415,14 +415,16 @@ window.BK_DATA = {
    "name": "독거노인 응급안전서비스 가입률",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 67,
-   "target_2025": 65,
-   "target_2030": 80,
-   "source": "한국사회보장정보원",
+   "actual_2025": 31.4,
+   "target_2025": 30.5,
+   "target_2030": 37.5,
+   "source": "보건복지부 응급안전안심서비스 대상자 기본정보(공공데이터포털)·부여 통계연보",
    "definition": "독거노인 중 응급안전안심서비스 이용 비율",
    "rationale": "고독사·안전사고 예방",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2024,
+   "source_url": "https://www.data.go.kr/data/15128127/fileData.do",
+   "real_note": "65세 이상 대상자 2913명(2024-05-20 기준) ÷ 독거노인 9271명(부여 통계연보 2023년 말). 기준 시점이 5개월 다름. 장애인 포함 전체 대상자는 2978명"
   },
   {
    "kpi_id": "V1",
@@ -505,31 +507,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "W5",
-   "year": 2021,
-   "value": 48
-  },
-  {
-   "kpi_id": "W5",
-   "year": 2022,
-   "value": 53
-  },
-  {
-   "kpi_id": "W5",
-   "year": 2023,
-   "value": 57
-  },
-  {
-   "kpi_id": "W5",
-   "year": 2024,
-   "value": 62
-  },
-  {
-   "kpi_id": "W5",
-   "year": 2025,
-   "value": 67
-  },
   {
    "kpi_id": "V1",
    "year": 2021,
@@ -1252,6 +1229,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "W4",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "W5",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "W5",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "W5",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "W5",
+   "year": 2024,
+   "value": 31.4
+  },
+  {
+   "kpi_id": "W5",
    "year": 2025,
    "value": null
   }
@@ -2153,6 +2155,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 26
+  "realCount": 27
  }
 };
