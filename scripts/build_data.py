@@ -7,7 +7,9 @@ file:// 로 열어도 동작하도록 fetch 대신 전역 변수(window.BK_DATA)
 CSV 를 교체한 뒤 이 스크립트를 다시 실행하면 대시보드에 반영된다.
 """
 import csv
+import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -124,6 +126,30 @@ def main() -> None:
         encoding="utf-8",
     )
     print(f"wrote {OUT} ({OUT.stat().st_size:,} bytes)")
+    stamp_index()
+
+
+def stamp_index() -> None:
+    """index.html 의 css/js 주소에 내용 해시를 붙인다(?v=...).
+
+    GitHub Pages 는 정적 파일을 10분간 캐시하므로, 주소가 바뀌지 않으면
+    갱신된 데이터·코드가 브라우저에 늦게 반영된다.
+    """
+    index = ROOT / "index.html"
+    html = index.read_text(encoding="utf-8")
+
+    def repl(m: re.Match) -> str:
+        attr, path = m.group(1), m.group(2)
+        f = ROOT / path
+        if not f.is_file():
+            return m.group(0)
+        digest = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
+        return f'{attr}="{path}?v={digest}"'
+
+    new = re.sub(r'(src|href)="((?:js|css)/[^"?]+\.(?:js|css))(?:\?v=[0-9a-f]+)?"', repl, html)
+    if new != html:
+        index.write_text(new, encoding="utf-8")
+        print(f"stamped {index}")
 
 
 if __name__ == "__main__":
