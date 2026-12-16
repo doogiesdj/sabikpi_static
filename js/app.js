@@ -25,9 +25,11 @@
   // 실제 통계가 일부 들어오면 상단·사이드바 안내 문구를 바꾼다.
   if (model.overall.real > 0) {
     const set = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
-    set('data-chip', `실제 ${model.overall.real}개 · 예시 ${model.overall.total - model.overall.real}개`);
-    set('side-badge', '실제·예시 혼합');
-    set('side-note', `${model.overall.total}개 지표 중 ${model.overall.real}개는 공개 통계로 확인한 실제 값이고, 나머지와 모든 목표치는 예시 값입니다. 지표 카드의 '실제 연도' 표시와 지표 정의서에서 출처를 확인하세요.`);
+    const { real, total } = model.overall;
+    const mock = total - real;
+    set('data-chip', `실적 ${real}개 실제 값${mock ? ` · ${mock}개 예시` : ''} · 목표치 예시`);
+    set('side-badge', mock ? '실제·예시 혼합' : '목표치는 예시');
+    set('side-note', `${total}개 지표 중 ${real}개의 실적은 공개 통계로 확인한 실제 값이고, ${mock ? '나머지 실적과 ' : ''}모든 목표치는 예시 값입니다. 지표 카드의 '실제 연도' 표시와 지표 정의서에서 출처를 확인하세요.`);
   }
 
   const routes = [
