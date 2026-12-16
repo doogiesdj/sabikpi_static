@@ -242,17 +242,19 @@ window.BK_DATA = {
   {
    "kpi_id": "A5",
    "domain": "농업·농촌",
-   "name": "로컬푸드 공공급식 공급률",
+   "name": "충남 학교급식 지역산 공급률",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 58,
-   "target_2025": 60,
-   "target_2030": 70,
-   "source": "부여군 먹거리통합지원센터",
-   "definition": "학교·공공급식 식재료 중 부여산 비율",
-   "rationale": "지역 내 선순환 먹거리 체계 구축",
-   "is_real": false,
-   "data_year": 2025
+   "actual_2025": 68.2,
+   "target_2025": 70.6,
+   "target_2030": 82.3,
+   "source": "충청남도 '2026년 11월 공공급식 식재료 공급실적 분석'(투데이충남 2026-12-04 보도)",
+   "definition": "학교(공공)급식지원센터가 공급한 농·축·수산물 중 지역산 비율(충남 평균)",
+   "rationale": "지역 내 선순환 먹거리 체계 구축. 부여군 단위 값이 공개되지 않아 충남 평균으로 본다",
+   "is_real": true,
+   "data_year": 2026,
+   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=482249",
+   "real_note": "2026년 3~11월 학교급식 농·축·수산물 중 지역산 비율의 도 평균(연간 확정 아님). 1위 예산군 77.9%. 부여군 값은 공개되지 않음"
   },
   {
    "kpi_id": "E1",
@@ -497,31 +499,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "A5",
-   "year": 2021,
-   "value": 41
-  },
-  {
-   "kpi_id": "A5",
-   "year": 2022,
-   "value": 46
-  },
-  {
-   "kpi_id": "A5",
-   "year": 2023,
-   "value": 49
-  },
-  {
-   "kpi_id": "A5",
-   "year": 2024,
-   "value": 54
-  },
-  {
-   "kpi_id": "A5",
-   "year": 2025,
-   "value": 58
-  },
   {
    "kpi_id": "E2",
    "year": 2021,
@@ -1246,6 +1223,31 @@ window.BK_DATA = {
    "kpi_id": "A3",
    "year": 2025,
    "value": null
+  },
+  {
+   "kpi_id": "A5",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "A5",
+   "year": 2022,
+   "value": 64.2
+  },
+  {
+   "kpi_id": "A5",
+   "year": 2023,
+   "value": 65
+  },
+  {
+   "kpi_id": "A5",
+   "year": 2024,
+   "value": 66
+  },
+  {
+   "kpi_id": "A5",
+   "year": 2025,
+   "value": 66.1
   }
  ],
  "eupmyeon": [
@@ -2145,6 +2147,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 22
+  "realCount": 23
  }
 };
