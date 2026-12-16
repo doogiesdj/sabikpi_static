@@ -729,27 +729,27 @@ window.BK_DATA = {
   {
    "kpi_id": "E1",
    "year": 2021,
-   "value": null
+   "value": 72.5
   },
   {
    "kpi_id": "E1",
    "year": 2022,
-   "value": null
+   "value": 76.3
   },
   {
    "kpi_id": "E1",
    "year": 2023,
-   "value": null
+   "value": 71.6
   },
   {
    "kpi_id": "E1",
    "year": 2024,
-   "value": null
+   "value": 75.8
   },
   {
    "kpi_id": "E1",
    "year": 2025,
-   "value": null
+   "value": 75.1
   },
   {
    "kpi_id": "E5",
