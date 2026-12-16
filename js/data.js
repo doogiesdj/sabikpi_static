@@ -211,14 +211,16 @@ window.BK_DATA = {
    "name": "스마트팜 보급 면적",
    "unit": "ha",
    "direction": "up",
-   "actual_2025": 118,
-   "target_2025": 130,
-   "target_2030": 250,
-   "source": "농림축산식품부 스마트팜 현황",
-   "definition": "ICT 융복합 시설원예·축사 면적",
+   "actual_2025": 90.3,
+   "target_2025": 99.5,
+   "target_2030": 191,
+   "source": "부여군 발표(KBS 대전 2023-07-05 보도)",
+   "definition": "ICT 융복합 스마트팜 온실(시설원예) 면적",
    "rationale": "고령화·인력난 대응을 위한 생산성 혁신",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2023,
+   "source_url": "https://news.kbs.co.kr/news/view.do?ncd=7716432",
+   "real_note": "충남 스마트팜 면적의 40%. 기준 시점은 보도에 없어 보도 연도로 둠. 언론 보도 1건(2025-05 KBS는 충남의 43%라고만 보도)"
   },
   {
    "kpi_id": "A4",
@@ -495,31 +497,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "A3",
-   "year": 2021,
-   "value": 62
-  },
-  {
-   "kpi_id": "A3",
-   "year": 2022,
-   "value": 78
-  },
-  {
-   "kpi_id": "A3",
-   "year": 2023,
-   "value": 88
-  },
-  {
-   "kpi_id": "A3",
-   "year": 2024,
-   "value": 105
-  },
-  {
-   "kpi_id": "A3",
-   "year": 2025,
-   "value": 118
-  },
   {
    "kpi_id": "A5",
    "year": 2021,
@@ -1244,6 +1221,31 @@ window.BK_DATA = {
    "kpi_id": "T5",
    "year": 2025,
    "value": 80.3
+  },
+  {
+   "kpi_id": "A3",
+   "year": 2021,
+   "value": 77.3
+  },
+  {
+   "kpi_id": "A3",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "A3",
+   "year": 2023,
+   "value": 90.3
+  },
+  {
+   "kpi_id": "A3",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "A3",
+   "year": 2025,
+   "value": null
   }
  ],
  "eupmyeon": [
@@ -2143,6 +2145,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 21
+  "realCount": 22
  }
 };
