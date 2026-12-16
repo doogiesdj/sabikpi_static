@@ -361,19 +361,19 @@ window.BK_DATA = {
   {
    "kpi_id": "W2",
    "domain": "복지·보건",
-   "name": "통합돌봄 서비스 제공 가구(누적)",
-   "unit": "가구",
-   "direction": "up",
-   "actual_2025": 86,
-   "target_2025": 82.7,
-   "target_2030": 138,
-   "source": "부여군 발표(아주경제 2026-06-01 보도)",
-   "definition": "통합돌봄 체계로 맞춤형 서비스를 제공한 가구 수(누적)",
-   "rationale": "살던 곳에서 노후를 보내는 돌봄 체계 — 이용 인원이 공개되지 않아 부여군이 발표한 누적 제공 가구로 본다",
+   "name": "연간 미충족의료율(병의원)",
+   "unit": "%",
+   "direction": "down",
+   "actual_2025": 4,
+   "target_2025": 4,
+   "target_2030": 3,
+   "source": "질병관리청 지역사회건강조사(지역건강통계 한눈에 보기)",
+   "definition": "최근 1년 동안 병의원(치과 제외)에 가고 싶을 때 가지 못한 19세 이상의 비율(표준화율) — 낮을수록 좋음",
+   "rationale": "살던 곳에서 필요한 진료를 받을 수 있는지 보는 의료 접근성",
    "is_real": true,
-   "data_year": 2026,
-   "source_url": "https://www.ajunews.com/view/20260601121407506",
-   "real_note": "현재까지 누적 86가구에 맞춤형 통합돌봄 서비스 제공. 집계 시작 시점은 밝히지 않음(시범사업 2025년 7월 시작)"
+   "data_year": 2025,
+   "source_url": "https://chronic.kdca.go.kr/chs/stats/statsMain.do",
+   "real_note": "표준화율(표준오차 1.3), 조율 4.4%, 응답자 767명"
   },
   {
    "kpi_id": "W3",
@@ -436,11 +436,8 @@ window.BK_DATA = {
    "target_2025": 602,
    "target_2030": 484,
    "source": "온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023)",
-   "definition": "부여군 관할 연간 온실가스 직접 총배출량(흡수량 제외",
-   "rationale": " 도로수송은 주행거리 기준)",
-   "null": [
-    "2050 탄소중립 이행 — 낮을수록 좋음"
-   ],
+   "definition": "부여군 관할 연간 온실가스 직접 총배출량(흡수량 제외, 도로수송은 주행거리 기준)",
+   "rationale": "2050 탄소중립 이행 — 낮을수록 좋음",
    "is_real": true,
    "data_year": 2023,
    "source_url": "https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2",
@@ -1119,27 +1116,27 @@ window.BK_DATA = {
   {
    "kpi_id": "W2",
    "year": 2021,
-   "value": null
+   "value": 5.5
   },
   {
    "kpi_id": "W2",
    "year": 2022,
-   "value": null
+   "value": 3.3
   },
   {
    "kpi_id": "W2",
    "year": 2023,
-   "value": null
+   "value": 4.6
   },
   {
    "kpi_id": "W2",
    "year": 2024,
-   "value": null
+   "value": 10.3
   },
   {
    "kpi_id": "W2",
    "year": 2025,
-   "value": null
+   "value": 4
   },
   {
    "kpi_id": "W5",

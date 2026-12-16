@@ -96,7 +96,11 @@ V4,2021,13,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad
 V4,2022,9,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 198건·부상 290명. 조회 연도 2022년
 V4,2023,13,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 237건·부상 320명. 조회 연도 2023년
 V4,2024,11,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 226건·부상 285명. 조회 연도 2024년
-W2,2026,86,부여군 발표(아주경제 2026-06-01 보도),https://www.ajunews.com/view/20260601121407506,"현재까지 누적 86가구에 맞춤형 통합돌봄 서비스 제공. 집계 시작 시점은 밝히지 않음(시범사업 2025년 7월 시작)"
+W2,2021,5.5,질병관리청 지역사회건강조사(지역건강통계 한눈에 보기),https://chronic.kdca.go.kr/chs/stats/statsMain.do,"표준화율(표준오차 1.9), 조율 6.0%, 응답자 799명"
+W2,2022,3.3,질병관리청 지역사회건강조사(지역건강통계 한눈에 보기),https://chronic.kdca.go.kr/chs/stats/statsMain.do,"표준화율(표준오차 0.9), 조율 4.9%, 응답자 829명"
+W2,2023,4.6,질병관리청 지역사회건강조사(지역건강통계 한눈에 보기),https://chronic.kdca.go.kr/chs/stats/statsMain.do,"표준화율(표준오차 1.0), 조율 7.6%, 응답자 838명"
+W2,2024,10.3,질병관리청 지역사회건강조사(지역건강통계 한눈에 보기),https://chronic.kdca.go.kr/chs/stats/statsMain.do,"표준화율(표준오차 2.7), 조율 6.3%, 응답자 857명"
+W2,2025,4.0,질병관리청 지역사회건강조사(지역건강통계 한눈에 보기),https://chronic.kdca.go.kr/chs/stats/statsMain.do,"표준화율(표준오차 1.3), 조율 4.4%, 응답자 767명"
 W5,2024,31.4,보건복지부 응급안전안심서비스 대상자 기본정보(공공데이터포털)·부여 통계연보,https://www.data.go.kr/data/15128127/fileData.do,"65세 이상 대상자 2913명(2024-05-20 기준) ÷ 독거노인 9271명(부여 통계연보 2023년 말). 기준 시점이 5개월 다름. 장애인 포함 전체 대상자는 2978명"
 V1,2021,656.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 611.1천t. 2018년 기준 670.7천t"
 V1,2022,629.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 525.8천t. 2018년 기준 670.7천t"
