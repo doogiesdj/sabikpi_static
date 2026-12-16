@@ -92,3 +92,7 @@ E4,2023,99.7,부여 통계연보(2023년 기준) 4. 산업 및 농공단지,http
 W3,2021,68.8,국민건강보험공단 시군구별 국가건강검진 현황자료(일반검진)(공공데이터포털),https://www.data.go.kr/data/15149732/fileData.do,"대상 28142명 중 수검 19366명. 충남 평균 73.5%"
 W3,2022,69.4,국민건강보험공단 시군구별 국가건강검진 현황자료(일반검진)(공공데이터포털),https://www.data.go.kr/data/15149732/fileData.do,"대상 27491명 중 수검 19089명. 충남 평균 74.7%"
 W3,2023,70.9,국민건강보험공단 시군구별 국가건강검진 현황자료(일반검진)(공공데이터포털),https://www.data.go.kr/data/15149732/fileData.do,"대상 27545명 중 수검 19542명. 충남 평균 75.4%"
+V4,2021,13,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 193건·부상 264명. 조회 연도 2021년
+V4,2022,9,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 198건·부상 290명. 조회 연도 2022년
+V4,2023,13,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 237건·부상 320명. 조회 연도 2023년
+V4,2024,11,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 226건·부상 285명. 조회 연도 2024년

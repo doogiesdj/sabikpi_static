@@ -804,22 +804,22 @@ window.BK_DATA = {
   {
    "kpi_id": "V4",
    "year": 2021,
-   "value": null
+   "value": 13
   },
   {
    "kpi_id": "V4",
    "year": 2022,
-   "value": null
+   "value": 9
   },
   {
    "kpi_id": "V4",
    "year": 2023,
-   "value": null
+   "value": 13
   },
   {
    "kpi_id": "V4",
    "year": 2024,
-   "value": null
+   "value": 11
   },
   {
    "kpi_id": "V4",
