@@ -10,7 +10,6 @@ W1,2024,4953,충남노인일자리통합지원센터 게재 기사(투데이충�
 V4,2025,9,도로교통공단 TAAS 시군구별 교통사고,https://taas.koroad.or.kr/sta/acs/gus/selectSignguTfcacd.do?menuId=WEB_KMP_OVT_MVT_TAG_SGT,사고 200건·부상 286명. 전국 합계가 2025년 값과 일치해 2025년으로 판단
 V5,2024,2.83,행정안전부 지역안전지수(KOSIS 지역안전등급현황),https://www.ndmi.go.kr/home/board/download.do?menukey=6011&fno=8960&bid=10&did=2239255,6개 분야 등급 평균(2·2·3·3·3·4). 열 제목 없는 발췌로 확인
 V5,2025,3.17,행정안전부 지역안전지수(국립재난안전연구원 게시),https://www.ndmi.go.kr/home/board/download.do?menukey=6011&fno=8960&bid=10&did=2239255,교통사고2·화재4·범죄3·생활안전3·자살3·감염병4의 평균
-T3,2026,142600,국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계),https://www.todaychungnam.net/news/articleView.html?idxno=480202,대체 지표: 카드를 쓴 체류인구 1인당 월평균 카드사용액 14.26만 원(2025.7~2026.6). 관광객 1인당 지출액과 정의가 다름
 E3,2021,11045,DataKorea(고용노동부 사업체노동실태현황 인용),https://www.datakorea.io/profile/region/44760,전국사업체조사 기반 사업체노동실태현황 종사자수. 전국사업체조사 종사자 합계와 범위가 다를 수 있음
 E3,2022,12455,DataKorea(고용노동부 사업체노동실태현황 인용),https://www.datakorea.io/profile/region/44760,전국사업체조사 기반 사업체노동실태현황 종사자수
 E3,2023,14159,DataKorea(고용노동부 사업체노동실태현황 인용),https://www.datakorea.io/profile/region/44760,전국사업체조사 기반 사업체노동실태현황 종사자수
@@ -77,3 +76,8 @@ A4,2021,25,부여군 발표(충청신문 2025-01-18 보도),https://www.dailycc.
 A4,2022,26,부여군 발표(충청신문 2025-01-18 보도),https://www.dailycc.net/news/articleView.html?idxno=822241,해당 연도 청년농업인 영농정착 지원사업 선정 인원. 2020~2024년 누적 153명(2020년 14명)
 A4,2023,32,부여군 발표(충청신문 2025-01-18 보도),https://www.dailycc.net/news/articleView.html?idxno=822241,해당 연도 청년농업인 영농정착 지원사업 선정 인원. 2020~2024년 누적 153명(2020년 14명)
 A4,2024,56,부여군 발표(충청신문 2025-01-18 보도),https://www.dailycc.net/news/articleView.html?idxno=822241,해당 연도 청년농업인 영농정착 지원사업 선정 인원. 2020~2024년 누적 153명(2020년 14명)
+T3,2021,14602,한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인),https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do,"외지인 관광소비 1,487억원(카드) ÷ 외지인 방문자 10,183,712명(연인원)"
+T3,2022,15089,한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인),https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do,"외지인 관광소비 1,663억원(카드) ÷ 외지인 방문자 11,023,642명(연인원)"
+T3,2023,15519,한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인),https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do,"외지인 관광소비 1,673억원(카드) ÷ 외지인 방문자 10,782,208명(연인원)"
+T3,2024,16988,한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인),https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do,"외지인 관광소비 1,709억원(카드) ÷ 외지인 방문자 10,057,978명(연인원)"
+T3,2025,17316,한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인),https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do,"외지인 관광소비 1,977억원(카드) ÷ 외지인 방문자 11,419,345명(연인원)"

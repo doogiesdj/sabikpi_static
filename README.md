@@ -27,6 +27,7 @@
 ```bash
 python scripts/make_mock.py          # 예시 CSV 생성
 python scripts/fetch_living.py       # 월별 생활인구·방문객 다시 받기 → data/living_monthly.csv, tourism_monthly.csv
+python scripts/fetch_tour_spend.py   # T3 관광객 1인당 지출액(데이터랩 외지인 관광소비 ÷ 방문자) → kpi_real.csv 에 붙일 행 출력
 python scripts/build_data.py         # CSV(+ kpi_real.csv) → js/data.js
 python scripts/build_geo.py <행정동 geojson>   # 경계·관광지 좌표 → js/geo.js
 ```

@@ -126,16 +126,16 @@ window.BK_DATA = {
    "name": "관광객 1인당 지출액",
    "unit": "원",
    "direction": "up",
-   "actual_2025": 142600,
-   "target_2025": 148156,
-   "target_2030": 185195,
-   "source": "국가데이터처·행정안전부 생활인구 통계(투데이충남 2026-11-12 재집계)",
-   "definition": "관광객 카드 소비액 ÷ 관광객 수",
+   "actual_2025": 17316,
+   "target_2025": 17991,
+   "target_2030": 22488,
+   "source": "한국관광데이터랩 지역별 관광현황(관광소비·방문자 수·외지인)",
+   "definition": "외지인 관광소비액(카드) ÷ 외지인 방문자 수(연인원)",
    "rationale": "방문객 수보다 지역에 남는 돈이 중요",
    "is_real": true,
-   "data_year": 2026,
-   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=480202",
-   "real_note": "대체 지표: 카드를 쓴 체류인구 1인당 월평균 카드사용액 14.26만 원(2025.7~2026.6). 관광객 1인당 지출액과 정의가 다름"
+   "data_year": 2025,
+   "source_url": "https://datalab.visitkorea.or.kr/datalab/portal/loc/getAreaDataForm.do",
+   "real_note": "외지인 관광소비 1,977억원(카드) ÷ 외지인 방문자 11,419,345명(연인원)"
   },
   {
    "kpi_id": "T4",
@@ -852,31 +852,6 @@ window.BK_DATA = {
    "value": 3.17
   },
   {
-   "kpi_id": "T3",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2022,
-   "value": null
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "T3",
-   "year": 2025,
-   "value": null
-  },
-  {
    "kpi_id": "E3",
    "year": 2021,
    "value": 11045
@@ -1250,6 +1225,31 @@ window.BK_DATA = {
    "kpi_id": "A4",
    "year": 2025,
    "value": null
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2021,
+   "value": 14602
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2022,
+   "value": 15089
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2023,
+   "value": 15519
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2024,
+   "value": 16988
+  },
+  {
+   "kpi_id": "T3",
+   "year": 2025,
+   "value": 17316
   }
  ],
  "eupmyeon": [
