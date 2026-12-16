@@ -225,19 +225,19 @@ window.BK_DATA = {
   {
    "kpi_id": "A4",
    "domain": "농업·농촌",
-   "name": "청년농업인(40세 미만)",
-   "unit": "명",
+   "name": "청년농업인 영농정착 지원 인원",
+   "unit": "명/년",
    "direction": "up",
-   "actual_2025": 293,
-   "target_2025": 308,
-   "target_2030": 428,
-   "source": "부여군 발표(뉴스프리존 2022-07-25 보도)",
-   "definition": "경영주 연령 40세 미만 농업경영체 수",
-   "rationale": "농업 승계와 농촌 공동체 유지의 열쇠",
+   "actual_2025": 56,
+   "target_2025": 59,
+   "target_2030": 82,
+   "source": "부여군 발표(충청신문 2025-01-18 보도)",
+   "definition": "해마다 청년농업인 영농정착 지원사업으로 새로 지원한 인원(만 18세 이상 40세 미만)",
+   "rationale": "농업 승계와 농촌 공동체 유지의 열쇠. 40세 미만 경영주 수는 시군 단위로 공개되지 않아 정착 지원 인원으로 본다",
    "is_real": true,
-   "data_year": 2022,
-   "source_url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=396082",
-   "real_note": "군이 지원 중인 40세 이하 농업경영체 등록 청년농업인. 언론 보도 1건"
+   "data_year": 2024,
+   "source_url": "https://www.dailycc.net/news/articleView.html?idxno=822241",
+   "real_note": "해당 연도 청년농업인 영농정착 지원사업 선정 인원. 2020~2024년 누적 153명(2020년 14명)"
   },
   {
    "kpi_id": "A5",
@@ -723,31 +723,6 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "A2",
-   "year": 2025,
-   "value": null
-  },
-  {
-   "kpi_id": "A4",
-   "year": 2021,
-   "value": null
-  },
-  {
-   "kpi_id": "A4",
-   "year": 2022,
-   "value": 293
-  },
-  {
-   "kpi_id": "A4",
-   "year": 2023,
-   "value": null
-  },
-  {
-   "kpi_id": "A4",
-   "year": 2024,
-   "value": null
-  },
-  {
-   "kpi_id": "A4",
    "year": 2025,
    "value": null
   },
@@ -1250,6 +1225,31 @@ window.BK_DATA = {
    "kpi_id": "E2",
    "year": 2025,
    "value": 4.28
+  },
+  {
+   "kpi_id": "A4",
+   "year": 2021,
+   "value": 25
+  },
+  {
+   "kpi_id": "A4",
+   "year": 2022,
+   "value": 26
+  },
+  {
+   "kpi_id": "A4",
+   "year": 2023,
+   "value": 32
+  },
+  {
+   "kpi_id": "A4",
+   "year": 2024,
+   "value": 56
+  },
+  {
+   "kpi_id": "A4",
+   "year": 2025,
+   "value": null
   }
  ],
  "eupmyeon": [
