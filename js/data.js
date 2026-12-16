@@ -432,14 +432,19 @@ window.BK_DATA = {
    "name": "온실가스 배출량",
    "unit": "천tCO₂eq",
    "direction": "down",
-   "actual_2025": 571,
-   "target_2025": 560,
-   "target_2030": 450,
-   "source": "환경부 지자체 온실가스 인벤토리",
-   "definition": "부여군 관할 연간 온실가스 배출량",
-   "rationale": "2050 탄소중립 이행 — 낮을수록 좋음",
-   "is_real": false,
-   "data_year": 2025
+   "actual_2025": 614.2,
+   "target_2025": 602,
+   "target_2030": 484,
+   "source": "온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023)",
+   "definition": "부여군 관할 연간 온실가스 직접 총배출량(흡수량 제외",
+   "rationale": " 도로수송은 주행거리 기준)",
+   "null": [
+    "2050 탄소중립 이행 — 낮을수록 좋음"
+   ],
+   "is_real": true,
+   "data_year": 2023,
+   "source_url": "https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2",
+   "real_note": "직접 총배출량(VKT 기준). 흡수원 반영 순배출량 462.7천t. 2018년 기준 670.7천t"
   },
   {
    "kpi_id": "V2",
@@ -507,31 +512,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "V1",
-   "year": 2021,
-   "value": 612
-  },
-  {
-   "kpi_id": "V1",
-   "year": 2022,
-   "value": 601
-  },
-  {
-   "kpi_id": "V1",
-   "year": 2023,
-   "value": 592
-  },
-  {
-   "kpi_id": "V1",
-   "year": 2024,
-   "value": 581
-  },
-  {
-   "kpi_id": "V1",
-   "year": 2025,
-   "value": 571
-  },
   {
    "kpi_id": "V2",
    "year": 2021,
@@ -1254,6 +1234,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "W5",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "V1",
+   "year": 2021,
+   "value": 656.2
+  },
+  {
+   "kpi_id": "V1",
+   "year": 2022,
+   "value": 629.2
+  },
+  {
+   "kpi_id": "V1",
+   "year": 2023,
+   "value": 614.2
+  },
+  {
+   "kpi_id": "V1",
+   "year": 2024,
+   "value": null
+  },
+  {
+   "kpi_id": "V1",
    "year": 2025,
    "value": null
   }
@@ -2155,6 +2160,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 27
+  "realCount": 28
  }
 };
