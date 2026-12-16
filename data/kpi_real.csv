@@ -105,3 +105,7 @@ V1,2023,614.2,온실가스종합정보센터 2025년 지역 온실가스 인벤�
 V2,2022,45.5,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 321,029MWh ÷ 전력판매량 705.1GWh(K-Energy Insight 정리, 한전 자료)"
 V2,2023,45.5,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 313,042MWh ÷ 전력판매량 688.6GWh(K-Energy Insight 정리, 한전 자료)"
 V2,2024,46.2,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 317,262MWh ÷ 전력판매량 687.0GWh(K-Energy Insight 정리, 한전 자료)"
+V3,2021,16.5,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 18,093.1톤 중 재활용 2,979.0톤. 처리방법별 합계로 계산(원표 총계 칸이 비어 있음)"
+V3,2022,18.3,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 18,211.5톤 중 재활용 3,339.2톤"
+V3,2023,19.8,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 18,178.1톤 중 재활용 3,592.4톤"
+V3,2024,29.9,환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계),https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006,"생활(가정)폐기물 발생 16,256.5톤 중 재활용 4,863.7톤"

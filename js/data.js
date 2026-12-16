@@ -469,14 +469,16 @@ window.BK_DATA = {
    "name": "생활폐기물 재활용률",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 58.4,
-   "target_2025": 60,
-   "target_2030": 70,
-   "source": "환경부 전국 폐기물 발생 및 처리현황",
-   "definition": "생활폐기물 중 재활용된 비율",
+   "actual_2025": 29.9,
+   "target_2025": 30.7,
+   "target_2030": 35.8,
+   "source": "환경부·한국환경공단 전국 폐기물 발생 및 처리현황(생활계)",
+   "definition": "생활(가정)폐기물 발생량 중 재활용(물질·에너지회수)된 비율",
    "rationale": "자원순환과 처리비용 절감",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2024,
+   "source_url": "https://www.recycling-info.or.kr/rrs/stat/envStatList.do?bbsId=BBSMSTR_000000000002&s_nttSj=KEC006",
+   "real_note": "생활(가정)폐기물 발생 16,256.5톤 중 재활용 4,863.7톤"
   },
   {
    "kpi_id": "V4",
@@ -514,31 +516,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "V3",
-   "year": 2021,
-   "value": 52
-  },
-  {
-   "kpi_id": "V3",
-   "year": 2022,
-   "value": 53.8
-  },
-  {
-   "kpi_id": "V3",
-   "year": 2023,
-   "value": 55
-  },
-  {
-   "kpi_id": "V3",
-   "year": 2024,
-   "value": 57
-  },
-  {
-   "kpi_id": "V3",
-   "year": 2025,
-   "value": 58.4
-  },
   {
    "kpi_id": "P3",
    "year": 2021,
@@ -1261,6 +1238,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "V2",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "V3",
+   "year": 2021,
+   "value": 16.5
+  },
+  {
+   "kpi_id": "V3",
+   "year": 2022,
+   "value": 18.3
+  },
+  {
+   "kpi_id": "V3",
+   "year": 2023,
+   "value": 19.8
+  },
+  {
+   "kpi_id": "V3",
+   "year": 2024,
+   "value": 29.9
+  },
+  {
+   "kpi_id": "V3",
    "year": 2025,
    "value": null
   }
@@ -2162,6 +2164,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 29
+  "realCount": 30
  }
 };
