@@ -157,17 +157,19 @@ window.BK_DATA = {
   {
    "kpi_id": "T5",
    "domain": "관광·역사문화",
-   "name": "세계유산 방문 만족도",
+   "name": "충남 관광여행 만족도",
    "unit": "점",
    "direction": "up",
-   "actual_2025": 83.1,
-   "target_2025": 85,
-   "target_2030": 88,
-   "source": "부여군 관광객 만족도 조사",
-   "definition": "100점 만점 방문객 만족도 조사 평균",
-   "rationale": "재방문·추천으로 이어지는 관광 품질 지표",
-   "is_real": false,
-   "data_year": 2025
+   "actual_2025": 80.3,
+   "target_2025": 82.1,
+   "target_2030": 85,
+   "source": "2025 국민여행조사 보고서 분석편 표 2-2-93",
+   "definition": "국민여행조사 여행지별 관광여행 전반적 만족도(충남, 100점 환산)",
+   "rationale": "재방문·추천으로 이어지는 관광 품질 지표. 부여군 단위 통계가 없어 충남 값으로 본다",
+   "is_real": true,
+   "data_year": 2025,
+   "source_url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=310925",
+   "real_note": "여행지별 전반적 만족도-관광여행 표의 충남 전체 값(100점 환산). 부여군 단위 값 없음"
   },
   {
    "kpi_id": "A1",
@@ -493,31 +495,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "T5",
-   "year": 2021,
-   "value": 78.2
-  },
-  {
-   "kpi_id": "T5",
-   "year": 2022,
-   "value": 79.5
-  },
-  {
-   "kpi_id": "T5",
-   "year": 2023,
-   "value": 80.6
-  },
-  {
-   "kpi_id": "T5",
-   "year": 2024,
-   "value": 81.8
-  },
-  {
-   "kpi_id": "T5",
-   "year": 2025,
-   "value": 83.1
-  },
   {
    "kpi_id": "A3",
    "year": 2021,
@@ -1242,6 +1219,31 @@ window.BK_DATA = {
    "kpi_id": "T4",
    "year": 2025,
    "value": 95
+  },
+  {
+   "kpi_id": "T5",
+   "year": 2021,
+   "value": 80.7
+  },
+  {
+   "kpi_id": "T5",
+   "year": 2022,
+   "value": 80.5
+  },
+  {
+   "kpi_id": "T5",
+   "year": 2023,
+   "value": 79.7
+  },
+  {
+   "kpi_id": "T5",
+   "year": 2024,
+   "value": 79.1
+  },
+  {
+   "kpi_id": "T5",
+   "year": 2025,
+   "value": 80.3
   }
  ],
  "eupmyeon": [
@@ -2141,6 +2143,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 20
+  "realCount": 21
  }
 };
