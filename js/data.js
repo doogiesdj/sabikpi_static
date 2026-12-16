@@ -904,17 +904,17 @@ window.BK_DATA = {
   {
    "kpi_id": "W3",
    "year": 2021,
-   "value": null
+   "value": 68.8
   },
   {
    "kpi_id": "W3",
    "year": 2022,
-   "value": null
+   "value": 69.4
   },
   {
    "kpi_id": "W3",
    "year": 2023,
-   "value": null
+   "value": 70.9
   },
   {
    "kpi_id": "W3",
