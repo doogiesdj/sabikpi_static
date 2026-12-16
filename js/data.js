@@ -452,14 +452,16 @@ window.BK_DATA = {
    "name": "재생에너지 발전 비중",
    "unit": "%",
    "direction": "up",
-   "actual_2025": 21.8,
-   "target_2025": 20,
-   "target_2030": 30,
-   "source": "한국에너지공단 신재생에너지 통계",
+   "actual_2025": 46.2,
+   "target_2025": 42.4,
+   "target_2030": 63.6,
+   "source": "한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량",
    "definition": "관내 전력소비 대비 재생에너지 발전량",
    "rationale": "영농형 태양광 등 농촌형 에너지 전환",
-   "is_real": false,
-   "data_year": 2025
+   "is_real": true,
+   "data_year": 2024,
+   "source_url": "https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do",
+   "real_note": "재생에너지 발전량 317,262MWh ÷ 전력판매량 687.0GWh(K-Energy Insight 정리, 한전 자료)"
   },
   {
    "kpi_id": "V3",
@@ -512,31 +514,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "V2",
-   "year": 2021,
-   "value": 14.2
-  },
-  {
-   "kpi_id": "V2",
-   "year": 2022,
-   "value": 16.3
-  },
-  {
-   "kpi_id": "V2",
-   "year": 2023,
-   "value": 17.8
-  },
-  {
-   "kpi_id": "V2",
-   "year": 2024,
-   "value": 20
-  },
-  {
-   "kpi_id": "V2",
-   "year": 2025,
-   "value": 21.8
-  },
   {
    "kpi_id": "V3",
    "year": 2021,
@@ -1259,6 +1236,31 @@ window.BK_DATA = {
   },
   {
    "kpi_id": "V1",
+   "year": 2025,
+   "value": null
+  },
+  {
+   "kpi_id": "V2",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "V2",
+   "year": 2022,
+   "value": 45.5
+  },
+  {
+   "kpi_id": "V2",
+   "year": 2023,
+   "value": 45.5
+  },
+  {
+   "kpi_id": "V2",
+   "year": 2024,
+   "value": 46.2
+  },
+  {
+   "kpi_id": "V2",
    "year": 2025,
    "value": null
   }
@@ -2160,6 +2162,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 28
+  "realCount": 29
  }
 };

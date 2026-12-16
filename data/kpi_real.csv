@@ -102,3 +102,6 @@ W5,2024,31.4,보건복지부 응급안전안심서비스 대상자 기본정보(
 V1,2021,656.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 611.1천t. 2018년 기준 670.7천t"
 V1,2022,629.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 525.8천t. 2018년 기준 670.7천t"
 V1,2023,614.2,온실가스종합정보센터 2025년 지역 온실가스 인벤토리(2010-2023),https://www.gir.go.kr/home/board/read.do?menuId=36&boardId=89&boardMasterId=2,"직접 총배출량(VKT 기준). 흡수원 반영 순배출량 462.7천t. 2018년 기준 670.7천t"
+V2,2022,45.5,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 321,029MWh ÷ 전력판매량 705.1GWh(K-Energy Insight 정리, 한전 자료)"
+V2,2023,45.5,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 313,042MWh ÷ 전력판매량 688.6GWh(K-Energy Insight 정리, 한전 자료)"
+V2,2024,46.2,한국에너지공단 신재생에너지 보급통계(기초) ÷ 한전 시군구별 전력판매량,https://www.knrec.or.kr/biz/statistics/supply/supply02_03_list.do,"재생에너지 발전량 317,262MWh ÷ 전력판매량 687.0GWh(K-Energy Insight 정리, 한전 자료)"
