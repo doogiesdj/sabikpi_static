@@ -276,17 +276,19 @@ window.BK_DATA = {
   {
    "kpi_id": "E2",
    "domain": "경제·일자리·재정",
-   "name": "굿뜨래페이 결제액",
+   "name": "굿뜨래페이 일평균 사용액",
    "unit": "억원",
    "direction": "up",
-   "actual_2025": 1540,
-   "target_2025": 1600,
-   "target_2030": 2000,
-   "source": "부여군 지역화폐 운영 실적",
-   "definition": "지역사랑상품권(굿뜨래페이) 연간 결제액",
-   "rationale": "소상공인 매출과 역외 유출 방지 효과",
-   "is_real": false,
-   "data_year": 2025
+   "actual_2025": 4.41,
+   "target_2025": 4.6,
+   "target_2030": 5.7,
+   "source": "부여군 발표(투데이충남 2026-10-13 보도)",
+   "definition": "지역사랑상품권(굿뜨래페이) 하루 평균 사용액(7월 1일~10월 11일 기준)",
+   "rationale": "소상공인 매출과 역외 유출 방지 효과. 연간 결제액이 공개되지 않아 부여군이 발표한 같은 기간 일평균으로 본다",
+   "is_real": true,
+   "data_year": 2026,
+   "source_url": "https://www.todaychungnam.net/news/articleView.html?idxno=477470",
+   "real_note": "7월 1일~10월 11일 누적 454.7억원(103일). 백제문화제 9일간은 44.36억원(일평균 4.93억). 연간 값 아님"
   },
   {
    "kpi_id": "E3",
@@ -499,31 +501,6 @@ window.BK_DATA = {
   }
  ],
  "trend": [
-  {
-   "kpi_id": "E2",
-   "year": 2021,
-   "value": 1120
-  },
-  {
-   "kpi_id": "E2",
-   "year": 2022,
-   "value": 1223
-  },
-  {
-   "kpi_id": "E2",
-   "year": 2023,
-   "value": 1328
-  },
-  {
-   "kpi_id": "E2",
-   "year": 2024,
-   "value": 1440
-  },
-  {
-   "kpi_id": "E2",
-   "year": 2025,
-   "value": 1540
-  },
   {
    "kpi_id": "W2",
    "year": 2021,
@@ -1248,6 +1225,31 @@ window.BK_DATA = {
    "kpi_id": "A5",
    "year": 2025,
    "value": 66.1
+  },
+  {
+   "kpi_id": "E2",
+   "year": 2021,
+   "value": null
+  },
+  {
+   "kpi_id": "E2",
+   "year": 2022,
+   "value": null
+  },
+  {
+   "kpi_id": "E2",
+   "year": 2023,
+   "value": null
+  },
+  {
+   "kpi_id": "E2",
+   "year": 2024,
+   "value": 3.01
+  },
+  {
+   "kpi_id": "E2",
+   "year": 2025,
+   "value": 4.28
   }
  ],
  "eupmyeon": [
@@ -2147,6 +2149,6 @@ window.BK_DATA = {
  "meta": {
   "isSample": true,
   "baseYear": 2025,
-  "realCount": 23
+  "realCount": 24
  }
 };
